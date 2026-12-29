@@ -1,0 +1,1971 @@
+<!doctype html><html lang=sv><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Maskora</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgNTEyIDUxMiIgd2lkdGg9IjEwMjQiIGhlaWdodD0iMTAyNCI+CjxkZWZzPgo8cmFkaWFsR3JhZGllbnQgaWQ9InNreSI+PHN0b3Agc3RvcC1jb2xvcj0iIzcyZmZmMSIvPjxzdG9wIG9mZnNldD0iLjYyIiBzdG9wLWNvbG9yPSIjNDgzNWI1Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMTEwOTMxIi8+PC9yYWRpYWxHcmFkaWVudD4KPGxpbmVhckdyYWRpZW50IGlkPSJnb2xkIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiNmZmZiYTciLz48c3RvcCBvZmZzZXQ9Ii40MyIgc3RvcC1jb2xvcj0iI2ZmY2YyOCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2ZmNTYxNCIvPjwvbGluZWFyR3JhZGllbnQ+CjxsaW5lYXJHcmFkaWVudCBpZD0id2luZyIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjYjRmZmZmIi8+PHN0b3Agb2Zmc2V0PSIuMzUiIHN0b3AtY29sb3I9IiMxMmVmZWIiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM0OTIzYWEiLz48L2xpbmVhckdyYWRpZW50Pgo8ZyBpZD0iaGFsZiI+CjxwYXRoIGZpbGw9IiMwNjE0MzgiIGQ9Ik0yNTggNjVMMTQ2IDE0MyAzMSA2NiA2NCAyNDYgNDQgMjgwIDExOSAzMDIgMTAyIDM0MyAyNTggNDU5WiIvPgo8cGF0aCBmaWxsPSJ1cmwoI3dpbmcpIiBkPSJNMjU2IDg4TDE0OCAxNjUgNTIgMTAwIDgxIDIzMyAxMDEgMTY3IDI1NiAyNjRaIi8+CjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik01MiAxMDBMMTQ5IDE2NSAyMzggMTAxIDE1MSAxODRaIi8+CjxwYXRoIGZpbGw9InVybCgjZ29sZCkiIGQ9Ik03MyAxNTFMMjU0IDI1NSAyMzAgMzE5IDIxMiAyNjcgOTEgMjE0WiIvPgo8cGF0aCBmaWxsPSIjZmZmIiBkPSJNMTE3IDI0NUwyMDEgMjgxIDIxMyAzMTMgMTQ1IDI5NFoiLz4KPHBhdGggZmlsbD0idXJsKCN3aW5nKSIgZD0iTTk1IDI0N0wxMjkgMzA2IDE5OCAzMjggMjQyIDQxNiAxMzEgMzM1IDE0NiAzMjYgNzEgMjcyWiIvPgo8cGF0aCBmaWxsPSIjNzJmZmZmIiBkPSJNMTMxIDMzNUwxOTYgMzQ2IDI0MiA0MTZaIi8+CjwvZz48L2RlZnM+CjxwYXRoIGZpbGw9InVybCgjc2t5KSIgZD0iTTAgMEg1MTJWNTEySDBaIi8+CjxnIGZpbGw9IiM1OWRmZmYiIG9wYWNpdHk9Ii4yOCI+PHBhdGggZD0iTTI1NiAyNTZMMCAxNjRWMjAyTDI1NiAyNTYgNTEyIDE0OFYxOTBaTTI1NiAyNTZMMTIgNTEySDgyTDI1NiAyNTYgNDMxIDUxMkg1MDFaTTI1NiAyNTZMMTc0IDBIMjEwTDI1NiAyNTYgMzM3IDBIMzY5WiIvPjwvZz4KPHVzZSB4bGluazpocmVmPSIjaGFsZiIvPjx1c2UgeGxpbms6aHJlZj0iI2hhbGYiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDUxMikgc2NhbGUoLTEgMSkiLz4KPHBhdGggZD0iTTI1NiA0N0wzMjcgMTI4IDI1NiAyMjQgMTg1IDEyOFoiIGZpbGw9InVybCgjZ29sZCkiIHN0cm9rZT0iIzA5MTQzNiIgc3Ryb2tlLXdpZHRoPSIxMCIvPgo8cGF0aCBkPSJNMjE1IDE1MFYxMDZMMjU2IDEyOSAyOTcgMTA2VjE1MEwyNTYgMTk1WiIgZmlsbD0iIzI2MTQ1NCIvPgo8cGF0aCBkPSJNMjMyIDE0NVYxMzJMMjU2IDE0NiAyODAgMTMyVjE0NUwyNTYgMTcyWiIgZmlsbD0iIzYwZmZmOCIvPgo8cGF0aCBmaWxsPSJ1cmwoI2dvbGQpIiBkPSJNMjU2IDI0NUwyODUgMzAxIDI1NiAzOTUgMjI3IDMwMVoiLz48cGF0aCBmaWxsPSIjZmZmNmE2IiBkPSJNMjU2IDI0NVYzMjFMMjI3IDMwMVoiLz4KPHBhdGggZmlsbD0iI2ZmZTQ2NSIgZD0iTTY5IDM2OGwyMiAxNS0xNSAyMi0yMi0xNXptMzY3LTEgMjMgMTctMTYgMjItMjMtMTZ6TTM2OCA2NGwxOC0xMiAxMiAxOC0xOCAxMnoiLz4KPC9zdmc+Cg=="><style>
+*{box-sizing:border-box;user-select:none;touch-action:manipulation}
+body{margin:0;height:100dvh;display:grid;place-items:center;background:radial-gradient(ellipse,#403679,#100f2a);font: bold 16px system-ui;color:white}
+main{width:min(100vw,55dvh,510px);aspect-ratio: .55;container-type:inline-size;position:relative;overflow:hidden;border-radius:5cqw;background:radial-gradient(ellipse at 50% 35%,#9572fd,#4738a3 46%,#211950 76%);text-align:center;box-shadow:0 20px 80px #09052a}
+header,section{display:flex;justify-content:space-between;align-items:center}
+header{padding:5cqw 5cqw 3cqw;font-size:5cqw;font-weight:900}
+button{cursor:pointer;color:white;font:900 5cqw system-ui;border:0;border-radius:4cqw;background:linear-gradient(#796ce1,#5142b1);box-shadow:inset 0 2px #ffffff54,0 1cqw #251968,0 1.5cqw 0 .5cqw #100b3880;width:12cqw;height:11cqw}
+button:active{transform:translateY(1cqw)}
+small{display:block;color:#87ffeb;font-size:3cqw;letter-spacing:.15cqw}
+progress{width:86%;height:2.6cqw;border:none;display:block;margin:auto;border-radius:2cqw;overflow:hidden;background:#20174f}
+progress::-webkit-progress-bar{background:#20174f}
+progress::-webkit-progress-value{background:#50f5ce}
+canvas{display:block;width:100%;height:93cqw;touch-action:none}
+#hint{font-size:3.6cqw;height:7cqw}
+section{margin:0 3cqw;padding:2cqw;background:#100d38;border-radius:5cqw;box-shadow:0 2px #8672da}
+.slot{width:17cqw;height:17cqw;border-radius:3cqw;background:#302962;color:#54488a;font-size:8cqw;line-height:17cqw}
+#queue{touch-action:none;background:none;box-shadow:none;margin-top:4cqw}
+.gun{display:inline-grid;place-items:center;position:relative;width:16cqw;height:13cqw;margin-top:4cqw;background:linear-gradient(105deg,#fff6,transparent 40%,#0003),var(--c);box-shadow:inset 0 1cqw #fff5,inset 0 -1.6cqw #0003,0 1.2cqw #110d37;border-radius:45% 45% 28% 28%;text-shadow:0 2px #171133;-webkit-text-stroke:1px #181033;font-size:6cqw}
+.gun:before{content:'';position:absolute;bottom:86%;width:58%;height:46%;border-radius:40% 40% 10% 10%;background:radial-gradient(ellipse 48% 31% at 50% 33%,#161235 68%,#fff7 73%,transparent 90%),linear-gradient(90deg,#0003,#fff6,#0003),var(--c)}
+.slot .gun{transform:scale(.82);vertical-align:top;margin-top:3cqw}
+footer{font-size:3cqw;letter-spacing:.35cqw;color:#c6bfff;margin-top:2cqw}
+dialog{background:#372984;color:white;border:2px solid #998aff;border-radius:6cqw;width:min(85vw,360px);text-align:center}dialog::backdrop{background:#0b063abb}dialog button{width:90%;margin:12px auto;font-size:18px;height:48px}
+body{background:radial-gradient(ellipse at 50% 30%,#213765,#070f22 75%)}
+main{background:radial-gradient(ellipse 74% 36% at 50% 38%,#77dcff 0%,#3873cb 51%,transparent 95%),linear-gradient(#122454,#18469b 53%,#101f51 76%,#091633);box-shadow:inset 0 0 0 1px #8bbcff44,0 22px 75px #02071899;border-radius:24px}
+header{padding:4cqw 5cqw 2cqw;font-size:4.7cqw;text-shadow:0 .65cqw #0a235d}
+small{color:#7dfaff;font-size:3.1cqw}
+header button{background:linear-gradient(#599bff,#2852c7 65%,#2339a7);box-shadow:inset 0 2px #ffffff94,inset 0 -3px #112f99,0 1cqw #0c2050,0 0 0 .6cqw #0c2050}
+progress{height:2.3cqw;background:#092255;box-shadow:0 1px #92dfff66}
+progress::-webkit-progress-bar{background:#092255}
+progress::-webkit-progress-value{background:linear-gradient(#bbfff6,#21efce)}
+#hint{color:#ecfaff;text-shadow:0 2px #112452}
+#rack{background:linear-gradient(#93d6ff,#477bd3 18%,#254d9e 88%,#779cec);box-shadow:inset 0 2px #daffff,0 1cqw #0c255e,0 2cqw 3cqw #05103288}
+.slot{background:radial-gradient(ellipse at bottom,#214489,#08173b);color:#4872b1;box-shadow:inset 0 1cqw 1cqw #030d2d,0 2px #8ac1ff}
+.gun{background:radial-gradient(ellipse at 29% 14%,#fff9,transparent 27%),radial-gradient(ellipse at 47% 32%,transparent 34%,#090b325c 78%),var(--c);border-radius:48% 48% 30% 30%;box-shadow:inset 0 2px #ffffff80,inset 0 -1.3cqw #08122e4d,0 .9cqw #334873,0 1.7cqw #050e28,0 2.4cqw 2cqw #0007;paint-order:stroke fill;-webkit-text-stroke:1cqw #111735;text-shadow:0 .7cqw #090f2b}
+.gun:before{width:66%;height:58%;bottom:79%;background:radial-gradient(ellipse 50% 35% at 50% 34%,#040a21 51%,#364974 57%,#121b38 67%,#ffffffac 70%,transparent 90%),linear-gradient(90deg,#08163280,#fff9 24%,transparent 48%,#01052a78),var(--c);box-shadow:0 .5cqw #0a153944}
+.gun:after{content:"";width:1.6cqw;height:3.6cqw;position:absolute;left:-.55cqw;bottom:2cqw;background:linear-gradient(#d6edff,#536fa6 60%,#1a2f50);border-radius:1cqw;box-shadow:15.5cqw 0 #526d9f}
+footer{color:#91c6ff}
+#speaker{position:absolute;left:19cqw;top:5cqw;font-size:4.6cqw;padding:0}body{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}main{width:min(100vw,calc((100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)) * .55),510px)}#info{position:absolute;right:19cqw;top:5cqw}dialog p{font-size:16px;font-weight:500}
+
+footer{display:flex;align-items:center;justify-content:space-evenly;margin-top:1cqw}
+#bonus{width:auto;padding:0 3cqw;height:9cqw;font-size:3.3cqw}
+dialog{max-height:90dvh}dialog button{font-size:16px}
+footer{margin-top:1cqw}#title{font-size:4cqw}body{background:#24212c}
+main{background:radial-gradient(ellipse at 50% 33%,#74656c,transparent 52%),linear-gradient(#473f49,#554950 59%,#88757c 59.3%,#65545e 90%,#243c85 98%);border-radius:18px}
+header{padding:3cqw 5cqw 2cqw}
+header button,#speaker,#info{top:3cqw}
+header button:last-child{background:linear-gradient(#4ee352,#078913);box-shadow:inset 0 2px #b4ffad,0 1cqw #003f1c,0 0 0 .7cqw #193258}
+#stage{color:#ffe3b5}
+main>canvas{width:85cqw;height:79.05cqw;margin:auto}
+#hint{font-size:3.2cqw;height:6cqw}
+#rack{background:linear-gradient(#e9e8f1,#888697);box-shadow:0 1cqw #39303c;padding:1.2cqw;gap:1cqw}
+.slot{background:linear-gradient(#27222a,#433e43);color:#1b1920;text-shadow:0 .5cqw #57525b;box-shadow:inset 0 .7cqw 1.4cqw #100d15,0 .5cqw #ddd9e2}
+#queue{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,13cqw);height:42cqw;padding:0 6cqw;margin:3.5cqw 2cqw 0;align-items:start;justify-items:center}
+#queue .gun{margin-top:2.2cqw;height:11.7cqw;font-size:5.8cqw;border-radius:55% 55% 28% 28%;box-shadow:inset 0 .8cqw 1cqw #ffffff6b,inset 0 -1.3cqw #08122e4d,0 .7cqw #252034}
+#queue .gun:before{height:34%;bottom:83%}
+#queue .gun:disabled{filter:brightness(.84);cursor:default;z-index:1}
+#queue .gun:nth-child(n+7){filter:brightness(.68);z-index:0}
+#queue .gun:enabled{z-index:2}
+#queue .gun:active{transform:translateY(.7cqw)}
+footer{margin:0;background:linear-gradient(#365cd2,#132d74);box-shadow:inset 0 .7cqw #7499f1;height:15cqw;padding-bottom:1cqw}
+.slot .gun{transition:rotate .12s}
+main>canvas{height:90cqw;width:96.77cqw;position:relative;pointer-events:auto;margin-bottom:-11cqw}#hint{position:relative;pointer-events:none;transform:translateY(-77cqw);font-size:3cqw;color:#fff9}#rack{position:relative;gap:1cqw;justify-content:space-between}#rack.six .slot{width:14.4cqw}#rack.six .gun{transform:scale(.75);margin-left:-1.6cqw}#stage{font-size:2.6cqw}
+#danger{position:absolute;inset:0;z-index:20;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 3cqw 1cqw #ff1838,inset 0 0 11cqw 2cqw #ff0026ba}
+#danger svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 4px red)}
+#danger rect{fill:none;stroke:#ff9c9c;stroke-width:3;stroke-linecap:round;stroke-dasharray:100}
+main{aspect-ratio:100/202;width:min(100vw,calc((100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)) / 2.02),510px)}
+#powers{position:absolute;bottom:0;width:100%;height:20cqw;display:flex;align-items:center;justify-content:space-evenly;background:linear-gradient(#183b91,#091945)}
+#powers button{position:relative;width:15cqw;height:15cqw;border-radius:50%;background:radial-gradient(circle at 45% 22%,var(--h),#111b48 85%);border:.8cqw solid #598bfd;box-shadow:0 0 0 .6cqw #0b204b,inset 0 .6cqw .8cqw #fffa,0 1cqw 1cqw #06133e;font-size:9cqw;display:grid;place-items:center;padding:0}
+#powers svg{width:85%;filter:drop-shadow(0 2px 1px #0009)}
+#powers b{position:absolute;bottom:-1cqw;right:-1cqw;border-radius:50%;background:#224599;width:6cqw;line-height:6cqw;font-size:4cqw;border:.45cqw solid #85baff}
+#powers button:disabled{filter:grayscale(1);opacity:.6}
+#powers button.live{box-shadow:0 0 3cqw cyan,inset 0 0 2cqw cyan}
+#guide{line-height:1.65;text-align:left}
+#shop section{display:block;margin:0;padding:0;background:none;box-shadow:none;letter-spacing:normal;height:auto}
+#shop section button{letter-spacing:normal}
+#wallet{width:auto;white-space:nowrap;background:linear-gradient(#ffe68a,#ffae23);color:#402006;font-size:3.3cqw;height:9cqw;padding:0 2cqw}
+#shop{background:linear-gradient(150deg,#183c88,#101940);border-color:#77afff;padding:15px;box-sizing:border-box}
+#shop h2{margin:4px 0 8px}
+#shop strong,#reward,#shop b{color:#ffe076}
+#shop section button{display:flex;align-items:center;gap:10px;width:100%;margin:9px 0;height:64px;background:#25488a;border-radius:14px;text-align:left;padding:8px}
+#shop svg{width:40px;flex:none}
+#shop small{display:block;font-weight:500;color:#c1dcff}
+#shop b{margin-left:auto;white-space:nowrap;font-size:14px}
+#shop button:disabled{opacity:.7}
+#shop p{font-size:14px}
+#reward{font-size:18px;font-weight:bold}
+#landing{display:none}
+main.intro{background:radial-gradient(circle at 50% 42%,#60dfff 0,#2059be 27%,#10265c 49%,#080e28 83%)}
+main.intro>:not(canvas,#landing,#shop,#travel,#roundWarning){display:none}
+main.intro:before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 10deg at 50% 42%,#fff1 0deg 7deg,transparent 8deg 19deg);mask-image:linear-gradient(transparent,#000 40%,transparent 75%)}
+main.intro>canvas{position:absolute;top:41cqw;left:1.6cqw;pointer-events:none}
+.intro #landing{display:block;position:absolute;inset:0}
+#landing h1{margin:8cqw auto 0;font:italic 1000 18cqw/.87 system-ui;letter-spacing:-1cqw;transform:rotate(-5deg);text-shadow:0 1.5cqw #19366d,0 2.5cqw #070e29;-webkit-text-stroke:.65cqw #07153c;paint-order:stroke fill}
+#landing h1 span{display:block;color:#ffda47;font-size:16cqw;text-shadow:0 1.4cqw #ea5a18,0 2.4cqw #070e29}
+#journey{position:absolute;bottom:6cqw;width:100%}
+#journey strong{font-size:11cqw;display:block;letter-spacing:-.4cqw}
+#heroLabel{font-size:4cqw;letter-spacing:.6cqw;text-transform:uppercase;color:#9af1ff}
+#meter{margin:4cqw auto 2cqw;width:72%;height:2.6cqw;border-radius:4cqw;background:#030b25;overflow:hidden;outline:1px solid #6089bc}
+#meter i{display:block;height:100%;background:#42ebff}
+#summaryLine{font-size:3.6cqw;color:#d4e6ff}
+#homeShop{width:73%;height:12cqw;margin-top:4cqw;background:linear-gradient(#436cca,#244392);font-size:4.5cqw;border:1px solid #85bdff}
+#bonus{min-width:20cqw;font-size:4.3cqw}
+#begin{margin-top:4cqw;width:73%;height:16cqw;font-size:6cqw;background:linear-gradient(#fff18a,#ffb423);color:#381a0a;box-shadow:inset 0 .7cqw #fff9,0 1.5cqw #bf5308,0 2.3cqw #020921}
+#shop section button{height:auto;min-height:64px}#shop small{font-size:12px}#cloudLabel{width:94%;height:7cqw;background:none;box-shadow:none;font-size:3.2cqw;color:#9cf4ed}
+#cloudWarning{position:absolute;top:19cqw;left:15%;width:70%;height:7cqw;font-size:3cqw;z-index:10}
+#begin:disabled{opacity:.55}
+#journey{bottom:5cqw}
+#begin{margin-top:2cqw}
+body{background:#060e23}
+@media(pointer:coarse){
+ body{padding-bottom:calc(env(safe-area-inset-bottom) + var(--dock,0px));height:100svh}
+ main{width:min(100vw,calc((100svh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - var(--dock,0px)) / 2.02),510px)}
+}
+main:not(.intro){background:linear-gradient(#091533 0%,#182f69 18%,#3c549f 35%,#ee907d 56%,#172e58 56.2%,#091734 91%);box-shadow:0 10px 55px #0008}
+main.boss:not(.intro){background:linear-gradient(#210d35,#641f62 28%,#fa735c 56%,#442159 56.2%,#121739 91%)}
+#city{position:absolute;inset:0;width:100%;height:115cqw;pointer-events:none}
+header,progress{position:relative}
+#bar{width:73%;margin-left:6%;height:2.6cqw;background:#081630;border:1px solid #5a74a3}
+#bar::-webkit-progress-bar{background:#081630}
+#bar::-webkit-progress-value{background:linear-gradient(90deg,#17bdf5,#62ffcd)}
+#percent{position:absolute;top:15cqw;right:5cqw;font-size:3.5cqw;color:#a9f9ff;font-variant-numeric:tabular-nums}
+#hint{color:#ebf7ff;font-size:3.25cqw;letter-spacing:.02em}
+#hint.urgent{color:white;background:#a0163d;border-radius:2cqw;margin:auto;width:75%;line-height:6cqw}
+#rack{background:linear-gradient(#507ecd,#28416f 19%,#19305a);box-shadow:inset 0 .4cqw #9bcfff,0 .9cqw #050f29,0 2cqw 4cqw #0005}
+.slot{background:linear-gradient(#07132f,#142b52);color:#304978;text-shadow:0 1px #0a1a3a;box-shadow:inset 0 .6cqw 1cqw #030a22,0 .4cqw #87adf67a}
+#queue{position:relative}
+#queue .gun:enabled{transition:box-shadow .15s}
+#queue .gun.ready{box-shadow:inset 0 .7cqw #fff6,inset 0 -1.4cqw #06162a55,0 0 0 .6cqw #83ffe7,0 0 4cqw #18efcc99}
+#queue .ready:after{content:"✓";position:absolute;bottom:0;left:auto;height:5cqw;right:-3cqw;width:5cqw;line-height:5cqw;font:1000 3.5cqw/5cqw system-ui;border-radius:50%;background:#65ffda;color:#003e45;text-shadow:none;-webkit-text-stroke:0;box-shadow:0 .5cqw #107d8c}
+.slot.active{outline:.45cqw solid #6bffe0;outline-offset:-.4cqw}
+#queue .gun:disabled{filter:saturate(.78) brightness(.72)}
+footer,#powers{background:linear-gradient(#173972,#091838);box-shadow:inset 0 .35cqw #7bcfff44}
+#powers{background:#091838;box-shadow:none}
+#burst{position:absolute;pointer-events:none;top:93cqw;left:20%;width:60%;font-size:5cqw;font-weight:1000;color:#fff39e;text-shadow:0 2px 4px #060d28;opacity:0}
+#modal,#restart{background:linear-gradient(#1a3979,#0d193d);border:2px solid #639ff8}
+#result{font-size:7cqw;margin:1cqw 0}
+#next{background:linear-gradient(#fff59e,#ffb224);color:#462305;box-shadow:0 4px #cc650b}
+#stats{font-size:16px;color:#9eefff}
+#options{background:#122757}
+#options button{margin:6px auto}
+#powers button.live{outline:1cqw solid #fff184;transform:translateY(-1.5cqw)}#shop section button small{line-height:1.15;letter-spacing:0}main.intro>canvas{top:28cqw;width:79cqw;height:73.47cqw;left:10.5cqw}
+#landing h1{margin-top:5cqw;font-size:15cqw}
+#landing h1 span{font-size:13cqw}
+#journey strong{font-size:9cqw}
+#meter{margin:2cqw auto}
+#journey{bottom:5cqw}
+#begin,#homeShop{width:84%}
+#homeShop{height:11cqw}
+#tiles{display:flex;gap:2cqw;width:84%;margin:5cqw auto 0}
+#tiles button{height:22cqw;flex:1;font-size:3.6cqw;background:linear-gradient(#417de1,#213a87);border:1px solid #72bcff;position:relative;padding:0}
+#tiles button:nth-child(2){background:linear-gradient(#ac50db,#55258e);border-color:#f9a6ff}
+#tiles button:last-child{background:linear-gradient(#a95736,#632551);border-color:#ffba6e}
+#tiles svg,#tiles span{width:14cqw;height:14cqw;display:block;margin:auto;font-size:10cqw;filter:drop-shadow(0 3px 1px #12083288)}
+#tiles .available:after{content:'';position:absolute;right:1cqw;top:1cqw;background:#ff365c;border:2px solid white;border-radius:50%;width:3cqw;height:3cqw}
+#travel{background:linear-gradient(#193f89,#101e50);border-color:#70baff;padding:16px;width:min(94vw,390px);overflow:auto}
+#travel button,#returnHome{height:46px;margin:7px auto;font-size:16px}
+#travel h2{margin:6px auto 14px;font-size:23px}
+#travel p,#loot{font:600 15px/1.45 system-ui;color:#cff5ff}
+#travel .gold{background:linear-gradient(#fff49b,#ffa916);color:#421a01}
+#days{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+#days div{background:#142960;border:1px solid #4366af;border-radius:15px;padding:10px 1px;font-size:13px}
+#days b{display:block;font-size:26px;margin:6px auto}
+#days div:last-child{grid-column:1/-1}
+#days .today{background:#7342ad;border:2px solid #ffdb63}
+#days .taken{color:#7affd0;background:#10425b}
+#route{border-radius:16px;background:radial-gradient(ellipse at 10% 20%,#327fbf,transparent 48%),linear-gradient(#273277,#1b5694,#103355);max-height:53dvh;overflow:auto;touch-action:pan-y}
+#route svg{display:block;width:100%}
+#travel .pages{display:flex;align-items:center;justify-content:space-between}
+#travel .pages button{width:20%;font-size:22px}
+#travel button:disabled{opacity:.45}
+#loot svg,#travel .big{display:block;width:96px;margin:auto;animation:popChest .48s ease-out}
+@keyframes popChest{from{transform:scale(.45) rotate(-15deg)}70%{transform:scale(1.12)}}
+#rack,#rack.six{justify-content:space-around}
+#rack .slot,#rack.six .slot{width:21cqw}
+#hint i{display:inline-block;width:2.9cqw;height:2.9cqw;border-radius:50%;border:1px solid white;vertical-align:middle;margin:0 .4cqw;box-shadow:0 1px 2px #001}
+#tiles button:last-child:after{content:'✦';position:absolute;top:0;right:12%;color:#fff9ba;text-shadow:0 0 8px gold;font-size:7cqw}
+@media(prefers-reduced-motion:no-preference){
+#tiles button:last-child:after{animation:twinkle 2.6s infinite}
+#tiles .available span{animation:bop 3s infinite}
+}
+@keyframes twinkle{0%,70%,100%{transform:scale(.25) rotate(0);opacity:.2}85%{transform:scale(1.1) rotate(90deg);opacity:1}}
+@keyframes bop{0%,65%,100%{transform:none}75%{transform:translateY(-2cqw) rotate(-10deg)}88%{transform:rotate(8deg)}}
+#shop{background:radial-gradient(ellipse at top,#354792,#0c183e 68%);border-color:#799cfc;padding:16px}
+#shop section button{--accent:#83dfff;background:linear-gradient(105deg,color-mix(in srgb,var(--accent) 22%,#112853),#122653);border:1px solid #4864a0;border-left:4px solid var(--accent);padding:10px 8px;min-height:72px}
+#shop section button:nth-child(2){--accent:#96eb54}
+#shop section button:nth-child(3){--accent:#ff7286}
+#shop section button:nth-child(4){--accent:#59ffff}
+#shop section button:disabled{opacity:.86}
+#shop section b{background:#091636;border-radius:12px;padding:7px;font-size:13px;white-space:nowrap}
+#shop section small{color:#dfebff;margin-top:4px}
+#shop h2{margin:5px auto 12px}
+#modal.won{background:radial-gradient(ellipse at top,#3659b6,#102660 55%,#071535);border-color:#8edaff;padding:16px;overflow-x:hidden}
+#modal.won h2{margin:4px 0;font-size:26px}
+#modal.won p{margin:8px auto}
+#modal.won #next{background:linear-gradient(#fff69c,#ffb01c);color:#482002;margin:14px auto 6px}
+#medals{font:900 42px/1.15 system-ui;color:#ffdf55;text-shadow:0 3px #aa5611,0 5px #081331}
+#medals span{display:inline-block}
+#medals span:nth-child(2){font-size:52px}
+#medals .dim{color:#233e79;text-shadow:0 1px #739bed}
+#reward strong{display:block;font-size:22px;color:#fff3aa}
+#reward small{display:block;color:#9dfaff;font-size:14px}
+#upNext:not(:empty){display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px;background:#07143988;border-radius:16px;text-align:left;color:#a5cfff;padding:7px;font-size:13px}
+#upNext canvas{width:56px;height:56px}
+#upNext b{display:block;color:white;font-size:17px}
+#modal .flake{position:absolute;pointer-events:none;z-index:2;top:0;opacity:0}
+#modal .coin{color:gold;font-size:22px;text-shadow:0 2px #a34b00}
+#burst{width:86%;left:7%;font-style:italic;letter-spacing:.04em}
+main:not(.intro):not(.boss){background:var(--sky)}
+#playerBtn,#tasksBtn{position:absolute;top:5cqw;left:3cqw;width:24cqw;height:11cqw;z-index:3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:3.35cqw;border:1px solid #77abff;background:linear-gradient(#2e5aaa,#162e68);padding:0 1cqw}
+#tasksBtn{left:auto;right:3cqw;width:20cqw}
+#heroLabel{font-size:3.35cqw;letter-spacing:.23cqw}
+#identity input{user-select:text;width:95%;border:1px solid #83aeff;background:#091d50;color:white;border-radius:12px;padding:11px;font:bold 17px system-ui;text-align:center}
+#faces{display:flex;gap:4px;margin:8px auto}
+#travel #faces button{width:15%;background:#0d2456;border-radius:10px;font-size:22px;padding:0}
+#faces button[aria-pressed=true]{outline:2px solid gold}
+.mission,#medalGrid span,.taskwin{background:#0b2155;border:1px solid #4267a3;margin:10px auto;padding:12px;border-radius:15px;font-size:15px;line-height:1.55}
+.mission progress{display:block;width:100%;margin:8px auto;accent-color:#49e8cd}
+#medalGrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#medalGrid span{margin:0;padding:9px 2px;font-size:13px}
+.locked{filter:grayscale(1);opacity:.6}
+.earned,.taskwin{color:#8fffe0}
+#language{position:absolute;right:4cqw;top:19cqw;font-size:3.4cqw;width:15cqw;height:9cqw;z-index:4;background:#173673;border:1px solid #729ceb}
+#coach:not([hidden]){position:absolute;top:21cqw;left:2%;width:96%;display:flex;align-items:center;justify-content:space-between;color:#fff;background:#091d46ee;font-size:3.05cqw;border:1px solid #72b9ff;border-radius:3cqw;padding:1cqw 2cqw;z-index:5}
+#coach button{width:auto;height:7cqw;padding:0 2cqw;font-size:3cqw}
+main:has(#hint.urgent) #coach,main:has(#powers .live) #coach{display:none}
+#roundWarning{position:absolute;top:32cqw;left:7%;width:86%;padding:2cqw;background:#a51b38;border-radius:3cqw;z-index:15;font-size:3.5cqw}
+
+
+#emblem{position:absolute;top:19cqw;left:8cqw;width:13cqw;border-radius:30%;box-shadow:0 1cqw 2cqw #040e39;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+ #landing h1{animation:arrive .7s cubic-bezier(.2,.9,.3,1.35)}
+ #landing h1 span{animation:spark 1.15s ease-out}
+ #emblem{animation:seal .85s ease-out}
+ @keyframes arrive{from{opacity:0;transform:translateY(-9cqw) scale(.7) rotate(-14deg)}}
+ @keyframes spark{50%{filter:brightness(1.65) drop-shadow(0 0 9px gold)}}
+ @keyframes seal{from{opacity:0;transform:rotate(-40deg) scale(.3)}}
+}
+#scores{display:grid;gap:5px}
+#scores div{display:flex;align-items:center;justify-content:space-between;padding:10px;border-radius:10px;background:#071b47;color:#daeaff}
+#scores div.me{background:#164d65;outline:2px solid #71ffe3}
+#scores b{color:#ffd961}
+#scores div{gap:6px}#scores bdi{flex:1;overflow-wrap:anywhere;text-align:left}#scores b{white-space:nowrap}
+.portrait{width:32px;height:32px;object-fit:contain;vertical-align:middle;margin-right:5px}
+#playerBtn .portrait{width:7cqw;height:7cqw;margin-right:.7cqw}
+#scores{grid-template-columns:minmax(0,1fr);justify-content:stretch;margin:0}
+#faces{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:12px auto 5px;width:95%}
+#travel #faces button{width:100%;height:clamp(44px,13vw,55px);margin:0;display:grid;place-items:center;background:radial-gradient(#2859a4,#081b48);border:1px solid #4775bc}
+#travel #faces button[aria-pressed=true]{background:radial-gradient(#368cca,#113579);border-color:gold;box-shadow:0 0 10px #ffcf4280}
+#faces img{width:90%;height:90%;min-height:0;max-height:49px;object-fit:contain}
+#heroChoice{display:block;color:#ffda62;font-size:15px}
+#faces{grid-template-columns:repeat(4,1fr)}
+#faces button{position:relative}
+.sealed img{opacity:.34;filter:grayscale(.6)}
+.sealed:after{content:'🔒';position:absolute;right:0;bottom:1px;font-size:14px}
+.tier1,.tier2,.tier3{border-radius:30%;background:#081534;outline:2px solid var(--rim);box-shadow:0 0 9px var(--rim)}
+.tier1{--rim:#e69c65}.tier2{--rim:#89ecff}.tier3{--rim:#ffcd41}
+.sparkBadge{color:#ffe482;margin:8px 0;font-weight:900}
+@media(prefers-reduced-motion:no-preference){.sparkBadge{animation:badgeIn .75s ease-out}@keyframes badgeIn{0%{opacity:0;transform:scale(.65)}50%{transform:scale(1.08);text-shadow:0 0 14px gold}100%{transform:scale(1)}}}
+#landing h1{position:absolute;top:17.5cqw;left:18%;width:64%;margin:0;transform:rotate(-3deg);line-height:1}
+#landing h1 img{width:100%;display:block}
+#landing h1 span{font:900 2.35cqw system-ui;letter-spacing:.32cqw;color:#bdfaff;text-shadow:0 2px 4px #070829;-webkit-text-stroke:0}
+#emblem{left:3cqw;top:18.5cqw;width:14cqw}
+#language{right:3cqw;width:14cqw;top:20cqw}
+</style>
+<main class="intro"><div id="roundWarning" hidden role="alert"></div><div id="landing"><button id="language" aria-label="Svenska / English"></button><button id="playerBtn" onclick="playerView()"></button><button id="tasksBtn" onclick="missionsView()"></button><img id="emblem" alt=""><h1><img alt="Maskora" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDIgMTU0IiB3aWR0aD0iMTYwNCIgaGVpZ2h0PSIzMDgiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0iaWNlIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IndoaXRlIi8+PHN0b3Agb2Zmc2V0PSIuNDgiIHN0b3AtY29sb3I9IiNlY2ZmZmYiLz48c3RvcCBvZmZzZXQ9Ii41IiBzdG9wLWNvbG9yPSIjOTRmNWZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMzJjOWZmIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InN1biIgeDI9IjAiIHkyPSIxIj48c3RvcCBzdG9wLWNvbG9yPSIjZmZmYWI4Ii8+PHN0b3Agb2Zmc2V0PSIuNDgiIHN0b3AtY29sb3I9IiNmZmU5NmEiLz48c3RvcCBvZmZzZXQ9Ii41IiBzdG9wLWNvbG9yPSIjZmZkMTM3Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmY5NTI1Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzAgMzEpIHNrZXdYKC04KSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAxMDBMNyAwSDM2TDU1IDQxIDc0IDBIMTAzTDExMCAxMDBIODFMNzcgNDggNTUgODcgMzIgNDggMjkgMTAwWiIgZmlsbD0iIzExNjViZiIgc3Ryb2tlPSIjMDkwODJkIiBzdHJva2Utd2lkdGg9IjE5IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ2IDMxKSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMTAwTDMxIDBINzJMMTAzIDEwMEg3Mkw2NyA4MUgzNUwzMCAxMDBaTTQxIDU5SDYxTDUxIDIzWiIgZmlsbD0iIzExNjViZiIgc3Ryb2tlPSIjMDkwODJkIiBzdHJva2Utd2lkdGg9IjE5IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU1IDMxKSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTk2IDBMOTEgMjRIMzNWMzdMODIgNDIgOTUgNTVWODZMODEgMTAwSDBMNSA3Nkg2NFY2M0wxNSA1OCAyIDQ1VjE0TDE2IDBaIiBmaWxsPSIjMTE2NWJmIiBzdHJva2U9IiMwOTA4MmQiIHN0cm9rZS13aWR0aD0iMTkiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNjAgMzEpIHNrZXdYKC04KSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAxMDBWMEgzMVYzOUw2MiAwSDEwMEw1OCA0OSAxMDEgMTAwSDYyTDMxIDYxVjEwMFoiIGZpbGw9IiMxMTY1YmYiIHN0cm9rZT0iIzA5MDgyZCIgc3Ryb2tlLXdpZHRoPSIxOSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQ2NyAzMSkgc2tld1goLTgpIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDE4TDE4IDBIODFMOTkgMThWODJMODEgMTAwSDE4TDAgODJaTTMxIDI2Vjc0SDY4VjI2WiIgZmlsbD0iI2RlNDIxNSIgc3Ryb2tlPSIjMDkwODJkIiBzdHJva2Utd2lkdGg9IjE5IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTcyIDMxKSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMTAwVjBIODBMOTYgMTZWNTRMODAgNjggMTAyIDEwMEg2Nkw0NyA3MEgzMVYxMDBaTTMxIDI0VjQ2SDY1VjI0WiIgZmlsbD0iI2RlNDIxNSIgc3Ryb2tlPSIjMDkwODJkIiBzdHJva2Utd2lkdGg9IjE5IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjgwIDMxKSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMTAwTDMxIDBINzJMMTAzIDEwMEg3Mkw2NyA4MUgzNUwzMCAxMDBaTTQxIDU5SDYxTDUxIDIzWiIgZmlsbD0iI2RlNDIxNSIgc3Ryb2tlPSIjMDkwODJkIiBzdHJva2Utd2lkdGg9IjE5IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzAgMjcpIHNrZXdYKC04KSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAxMDBMNyAwSDM2TDU1IDQxIDc0IDBIMTAzTDExMCAxMDBIODFMNzcgNDggNTUgODcgMzIgNDggMjkgMTAwWiIgZmlsbD0iIzExNjViZiIgc3Ryb2tlPSIjMWExMzQzIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDYgMjcpIHNrZXdYKC04KSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAxMDBMMzEgMEg3MkwxMDMgMTAwSDcyTDY3IDgxSDM1TDMwIDEwMFpNNDEgNTlINjFMNTEgMjNaIiBmaWxsPSIjMTE2NWJmIiBzdHJva2U9IiMxYTEzNDMiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1NSAyNykgc2tld1goLTgpIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik05NiAwTDkxIDI0SDMzVjM3TDgyIDQyIDk1IDU1Vjg2TDgxIDEwMEgwTDUgNzZINjRWNjNMMTUgNTggMiA0NVYxNEwxNiAwWiIgZmlsbD0iIzExNjViZiIgc3Ryb2tlPSIjMWExMzQzIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNjAgMjcpIHNrZXdYKC04KSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAxMDBWMEgzMVYzOUw2MiAwSDEwMEw1OCA0OSAxMDEgMTAwSDYyTDMxIDYxVjEwMFoiIGZpbGw9IiMxMTY1YmYiIHN0cm9rZT0iIzFhMTM0MyIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDY3IDI3KSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMThMMTggMEg4MUw5OSAxOFY4Mkw4MSAxMDBIMThMMCA4MlpNMzEgMjZWNzRINjhWMjZaIiBmaWxsPSIjZGU0MjE1IiBzdHJva2U9IiMxYTEzNDMiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDU3MiAyNykgc2tld1goLTgpIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDEwMFYwSDgwTDk2IDE2VjU0TDgwIDY4IDEwMiAxMDBINjZMNDcgNzBIMzFWMTAwWk0zMSAyNFY0Nkg2NVYyNFoiIGZpbGw9IiNkZTQyMTUiIHN0cm9rZT0iIzFhMTM0MyIgc3Ryb2tlLXdpZHRoPSI4IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjgwIDI3KSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMTAwTDMxIDBINzJMMTAzIDEwMEg3Mkw2NyA4MUgzNUwzMCAxMDBaTTQxIDU5SDYxTDUxIDIzWiIgZmlsbD0iI2RlNDIxNSIgc3Ryb2tlPSIjMWExMzQzIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMCAxNikgc2tld1goLTgpIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDEwMEw3IDBIMzZMNTUgNDEgNzQgMEgxMDNMMTEwIDEwMEg4MUw3NyA0OCA1NSA4NyAzMiA0OCAyOSAxMDBaIiBmaWxsPSJ1cmwoI2ljZSkiIHN0cm9rZT0iIzA5MDgyZCIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE0NiAxNikgc2tld1goLTgpIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDEwMEwzMSAwSDcyTDEwMyAxMDBINzJMNjcgODFIMzVMMzAgMTAwWk00MSA1OUg2MUw1MSAyM1oiIGZpbGw9InVybCgjaWNlKSIgc3Ryb2tlPSIjMDkwODJkIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU1IDE2KSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTk2IDBMOTEgMjRIMzNWMzdMODIgNDIgOTUgNTVWODZMODEgMTAwSDBMNSA3Nkg2NFY2M0wxNSA1OCAyIDQ1VjE0TDE2IDBaIiBmaWxsPSJ1cmwoI2ljZSkiIHN0cm9rZT0iIzA5MDgyZCIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM2MCAxNikgc2tld1goLTgpIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDEwMFYwSDMxVjM5TDYyIDBIMTAwTDU4IDQ5IDEwMSAxMDBINjJMMzEgNjFWMTAwWiIgZmlsbD0idXJsKCNpY2UpIiBzdHJva2U9IiMwOTA4MmQiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0NjcgMTYpIHNrZXdYKC04KSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAxOEwxOCAwSDgxTDk5IDE4VjgyTDgxIDEwMEgxOEwwIDgyWk0zMSAyNlY3NEg2OFYyNloiIGZpbGw9InVybCgjc3VuKSIgc3Ryb2tlPSIjMDkwODJkIiBzdHJva2Utd2lkdGg9IjEwIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTcyIDE2KSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMTAwVjBIODBMOTYgMTZWNTRMODAgNjggMTAyIDEwMEg2Nkw0NyA3MEgzMVYxMDBaTTMxIDI0VjQ2SDY1VjI0WiIgZmlsbD0idXJsKCNzdW4pIiBzdHJva2U9IiMwOTA4MmQiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg2ODAgMTYpIHNrZXdYKC04KSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAxMDBMMzEgMEg3MkwxMDMgMTAwSDcyTDY3IDgxSDM1TDMwIDEwMFpNNDEgNTlINjFMNTEgMjNaIiBmaWxsPSJ1cmwoI3N1bikiIHN0cm9rZT0iIzA5MDgyZCIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwIDE2KSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMTAwTDcgMEgzNkw1NSA0MSA3NCAwSDEwM0wxMTAgMTAwSDgxTDc3IDQ4IDU1IDg3IDMyIDQ4IDI5IDEwMFoiIGZpbGw9InVybCgjaWNlKSIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjAiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDYgMTYpIHNrZXdYKC04KSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMCAxMDBMMzEgMEg3MkwxMDMgMTAwSDcyTDY3IDgxSDM1TDMwIDEwMFpNNDEgNTlINjFMNTEgMjNaIiBmaWxsPSJ1cmwoI2ljZSkiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjU1IDE2KSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTk2IDBMOTEgMjRIMzNWMzdMODIgNDIgOTUgNTVWODZMODEgMTAwSDBMNSA3Nkg2NFY2M0wxNSA1OCAyIDQ1VjE0TDE2IDBaIiBmaWxsPSJ1cmwoI2ljZSkiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzYwIDE2KSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMTAwVjBIMzFWMzlMNjIgMEgxMDBMNTggNDkgMTAxIDEwMEg2MkwzMSA2MVYxMDBaIiBmaWxsPSJ1cmwoI2ljZSkiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDY3IDE2KSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMThMMTggMEg4MUw5OSAxOFY4Mkw4MSAxMDBIMThMMCA4MlpNMzEgMjZWNzRINjhWMjZaIiBmaWxsPSJ1cmwoI3N1bikiIHN0cm9rZT0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIwIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTcyIDE2KSBza2V3WCgtOCkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTAgMTAwVjBIODBMOTYgMTZWNTRMODAgNjggMTAyIDEwMEg2Nkw0NyA3MEgzMVYxMDBaTTMxIDI0VjQ2SDY1VjI0WiIgZmlsbD0idXJsKCNzdW4pIiBzdHJva2U9Im5vbmUiIHN0cm9rZS13aWR0aD0iMCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDY4MCAxNikgc2tld1goLTgpIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0wIDEwMEwzMSAwSDcyTDEwMyAxMDBINzJMNjcgODFIMzVMMzAgMTAwWk00MSA1OUg2MUw1MSAyM1oiIGZpbGw9InVybCgjc3VuKSIgc3Ryb2tlPSJub25lIiBzdHJva2Utd2lkdGg9IjAiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4="><span>ROTATE · BLAST · CONQUER</span></h1><div id="journey"><div id="heroLabel"></div><strong id="currentStage"></strong><div id="meter"><i></i></div><div id="summaryLine"></div><button hidden id="cloudLabel"></button><button id="begin"></button><div id="tiles"></div><button id="homeShop">Maskkrafter · π</button></div></div><div id="danger" hidden aria-hidden="true"><svg viewBox="0 0 360 654" preserveAspectRatio="none"><rect x="2" y="2" width="356" height="650" rx="16" pathLength="100"/></svg></div><svg id="city" viewBox="0 0 400 460" aria-hidden="true"></svg><header><button id="info" aria-label="Spelhjälp och integritet" onclick="document.querySelector('#policy').showModal()">ⓘ</button><dialog id="policy"><h2>Maskora</h2><p>Dra med fingret för att vrida masken. Kanonerna kan träffa alla synliga kuber i samma färg, även genom hål och längs kanterna. Välj en kanon i översta raden. Du har tre platser. En kanon ligger kvar tills skotten är slut, även om färgen finns först längre in. Nästa kanon i samma kolumn flyttas fram. Om alla platser är upptagna och ingen kan skjuta har du fem till nio sekunder på dig att vrida fram ett mål. Var tionde bana är en bossbana med extra lager och fler färger. Din bästa svit ger 10, 25 eller 50 extra mynt vid 10, 25 eller 50 träffar. Du får en stjärna för att klara banan och en till vid 25 respektive 50 träffar i följd. Varje siffra visar hur många skott som finns kvar.</p><strong>Integritet</strong><p>Vid Pi-inloggning lagras ditt Pi-användar-ID, din bana, ditt valda namn, avatar, statistik, uppdrag, dina mynt, uppgraderingar och betalnings-ID hos Turso. Gästspel och väntande ändringar sparas på enheten. Första gången ett nytt konto ansluts importeras den här enhetens gästframsteg om de inte redan importerats. Mobilappen erbjuder frivilliga testannonser via Google AdMob. Google kan behandla IP-adress, enhetsidentifierare, annonsinteraktioner och diagnostik. Webbdemon visar inga riktiga annonser. Du kan rensa inställningen genom att ta bort appens data.</p><button id="adPrivacy">Annonsintegritet</button><button onclick="this.closest('dialog').close()">Stäng</button></dialog><button id="speaker"></button><button onclick="refreshSettingsLabels();optionsPanel.showModal()" aria-label="Pausa"><svg width="40%" height="55%" viewBox="0 0 20 20" style="vertical-align:middle" fill="white"><rect x="3" y="1" width="5" height="18" rx="1.5"/><rect x="12" y="1" width="5" height="18" rx="1.5"/></svg></button><div><small id="stage"></small><span id="title"></span></div><button onclick="speed=3-speed;this.textContent=speed+'×'">1×</button></header><progress value=0 id="bar"></progress><span id="percent"></span><div id="burst"></div><canvas width=800 height=744></canvas><div id="hint"></div><div hidden id="coach"><span aria-live="polite"></span><button onclick="endCoach()">Hoppa över</button></div><section id="rack"></section><section id="queue"></section><footer><span hidden id="left"></span><button id="wallet"></button><button id="bonus" aria-label="Se annons för en extra plats" onclick="askBonus()">▶️+ 1</button></footer><nav id="powers" aria-label="Maskkrafter">
+<button style="--h:#11cce1"><svg viewBox="0 0 64 64"><path d="M50 13C24 -5 -2 30 18 47S62 36 44 21S13 36 31 39Q40 40 37 31" stroke="#ceffff" stroke-width="7" fill="none" stroke-linecap="round"/></svg><b></b></button>
+<button style="--h:#ff9d24"><svg viewBox="0 0 64 64"><path fill="#ffc443" d="M2 51L22 12 30 25 39 5 62 51 39 51 33 41 39 32 24 40 29 51Z"/><path d="M36 20L40 10 47 25Z" fill="white"/></svg><b></b></button>
+<button style="--h:#bd64ff"><svg viewBox="0 0 64 64"><path fill="#fff262" d="M31 3H53L35 25H54L14 62 25 36H9Z"/></svg><b></b></button>
+<button style="--h:#ff6044"><svg viewBox="0 0 64 64"><g stroke="#ffeb80" stroke-width="5"><circle cx="32" cy="32" r="14" fill="#fff5a0"/><path d="M32 1V13M32 51V63M1 32H13M51 32H63M10 10L18 18M46 46L54 54M10 54L18 46M46 18L54 10"/></g></svg><b></b></button>
+<button aria-label="Inställningar" style="--h:#91aed6">⚙︎</button></nav>
+<dialog id="travel"></dialog><dialog id="restart"><h2>Börja om banan?</h2><p>Du förlorar dina träffar på den här banan.</p><button onclick="this.closest('dialog').close();start(level)">Börja om</button><button onclick="this.closest('dialog').close()">Fortsätt spela</button></dialog><dialog id="options"><h2>Paus</h2><button onclick="this.closest('dialog').close();document.querySelector('#restart').showModal()">Börja om banan</button><button id="volume"></button><button id="spin"></button><button onclick="goLanding()">Till startsidan</button><p id="guide"></p><button onclick="this.closest('dialog').close()">Fortsätt spela</button></dialog>
+
+<dialog id="offer"><h2>Extra kanonplats</h2><p>Se klart en annons för en fjärde plats tills du börjar om eller klarar banan.</p><p id="adStatus"></p><button id="watch"></button><button id="back" onclick="cancelBonus()">Tillbaka</button></dialog><dialog id="modal"><div id="medals"></div><h2 id="result"></h2><p id="stats"></p><p id="reward"></p><button id="rescue" aria-label="Se annons för en extra plats" onclick="askBonus()">▶️+ 1</button><div id="loot"></div><div id="upNext"></div><button id="next"></button><button id="returnHome" onclick="goLanding()">Till startsidan</button></dialog><dialog id="shop"><h2>Maskkrafter</h2><strong></strong><p>Varje köp ger en extra laddning direkt och vid alla framtida försök.</p><section></section><div id="piBox"><p id="piStatus">Exempelpriser i test-Pi. Betalning är avstängd här.</p><details id="accountDetails" hidden><summary>Mitt Pi-ID för testet</summary><input readonly aria-label="Pi-ID" onclick="this.select()" style="user-select:text;width:92%;font-size:16px"></details><button id="restorePi" hidden>Återställ tidigare testköp</button><button id="piLogin">Anslut Pi · Testnet</button></div><p id="coinNote">Du får 100 mynt per bana och 300 per bossbana.</p><p hidden id="storageWarning">Lagring är avstängd. Dina köp sparas bara under spelet.</p><button onclick="this.closest('dialog').close()">Tillbaka</button></dialog><button id="cloudWarning" hidden></button></main>
+<script>
+const prefKey='kovaDemo.language'
+let language=navigator.language.toLowerCase().startsWith('sv')?'sv':'en'
+try{language=localStorage.getItem(prefKey)||language}catch{}
+const english=language==='en'
+document.documentElement.lang=language
+const words={"Maskkrafter": "Mask powers", "Spelhjälp och integritet": "How to play and privacy", "Integritet": "Privacy", "Annonsintegritet": "Ad privacy", "Stäng av ljud": "Mute", "Slå på ljud": "Unmute", "Stäng": "Close", "Pausa": "Pause", "Paus": "Pause", "Inställningar": "Settings", "Se annons för en extra plats": "Watch an ad for an extra slot", "Börja om banan": "Restart level", "Du förlorar dina träffar på den här banan.": "This resets your progress on this level.", "Börja om från bana 1": "Restart from level 1", "Börja om": "Restart", "Fortsätt spela": "Continue", "Till startsidan": "Home", "Extra kanonplats": "Extra cannon slot", "Se klart en annons för en fjärde plats tills du börjar om eller klarar banan.": "Watch a full ad to get a fourth slot until you restart or finish the level.", "Tillbaka": "Back", "Varje köp ger en extra laddning direkt och vid alla framtida försök.": "Each purchase adds one charge now and on every future attempt.", "Exempelpriser i test-Pi. Betalning är avstängd här.": "Sample Test-Pi prices. Payments are disabled here.", "Mitt Pi-ID för testet": "My test Pi ID", "Återställ tidigare testköp": "Restore a test purchase", "Anslut Pi": "Connect Pi", "Du får 100 mynt per bana och 300 per bossbana.": "Earn 100 coins per level and 300 per boss level.", "Lagring är avstängd. Dina köp sparas bara under spelet.": "Storage is disabled. Purchases only last for this session.", "Fånga upp till 24 sammanhängande kuber av samma färg": "Catch up to 24 connected cubes of one color", "Krossa synliga kuber inom tre kubers radie": "Smash visible cubes within a three-cube radius", "Träffa tre grupper med upp till fem kuber i varje": "Strike three groups of up to five cubes each", "Ta bort vald färg i hela det träffade lagret": "Clear one color across the entire targeted layer", "Virvelvind": "Vortex", "Bergstöt": "Quake", "Blixtkedja": "Chain lightning", "Solstråle": "Sunbeam", "Tryck på masken": "Tap the mask", "Tryck på en färg": "Tap a color", "Ljud på": "Sound on", "Ljud av": "Sound off", "Automatisk rotation på": "Auto-rotate on", "Automatisk rotation av": "Auto-rotate off", "Välj en kraft och tryck på masken. Tryck på ikonen igen för att avbryta.": "Choose a power and tap the mask. Tap the icon again to cancel.", "Du börjar utan laddningar. Köp uppgraderingar med spelmynt för att få laddningar vid varje försök.": "You start without charges. Spend coins on upgrades to get charges on every attempt.", "Anslut igen": "Reconnect", "Ladda om": "Reload", "Sparar": "Saving", "Sparat på Pi-kontot": "Saved to Pi account", "Kontot har ändrats": "Account changed", "Ej synkat": "Not synced", "Tryck här": "Tap here", "av 2 000 avklarade": "of 2,000 completed", "2 000 av 2 000": "2,000 of 2,000", "Uppgradera": "Upgrade", "Endast test-Pi": "Test-Pi only", "Gäst": "Guest", "Anslut Pi för att synka": "Connect Pi to sync", "Anslut Pi igen för att synka": "Reconnect Pi to sync", "Kunde inte verifiera köpet. Anslut igen för att kontrollera det.": "Could not verify purchase. Reconnect to check it.", "Ansluter Pi": "Connecting to Pi", "Startar Pi": "Starting Pi", "Väntar på Pi": "Waiting for Pi", "Kontrollerar kontot": "Checking account", "Pi-inloggning": "Pi sign-in", "Hämta köp": "Load purchases", "Tidigare testköp": "Past test purchases", "Uppdatera köp": "Refresh purchases", "Ansluten": "Connected", "misslyckades": "failed", "Försök igen": "Try again", "Testköpet är klart.": "Test purchase complete.", "Avbrutet": "Canceled", "Köpt": "Owned", "laddningar": "charges", "laddning": "charge", "Storstad": "City", "Rymden": "Space", "Vulkan": "Volcano", "Isvärlden": "Ice World", "Smaragdskogen": "Emerald Forest", "Solöknen": "Sun Desert", "Korallrevet": "Coral Reef", "Måndalen": "Moon Valley", "Neonstaden": "Neon City", "Stjärnhavet": "Sea of Stars", "Eldbergen": "Fire Mountains", "Frosttopparna": "Frost Peaks", "Bambudalen": "Bamboo Valley", "Kopparöknen": "Copper Desert", "Djuphavet": "Deep Sea", "Skymningsdalen": "Twilight Valley", "Guldstaden": "Golden City", "Galaxen": "Galaxy", "Obsidianberget": "Obsidian Peak", "Norrskenet": "Northern Lights", "Klara tre banor": "Complete three levels", "Förstör 1 000 kuber": "Destroy 1,000 cubes", "Vinn utan maskkraft": "Win without powers", "Dagliga uppdrag": "Daily missions", "Endast klarade banor räknas. Belöningen delas ut direkt vid vinst. Nya uppdrag kl. 00.00 UTC.": "Only completed levels count. Rewards are automatic. Missions reset at midnight UTC.", "Första segern": "First win", "50 i rad": "50 in a row", "50 segrar": "50 wins", "Utan kraft": "No powers", "Min profil": "My profile", "Spelarnamn": "Player name", "Ditt spelarnamn": "Your player name", "Spara profil": "Save profile", "Klarade banor": "Levels cleared", "Bästa svit": "Best streak", "Kuber i segrar": "Cubes in wins", "Utan maskkraft": "No powers", "Medaljer": "Medals", "Svit och kuber räknas från den här uppdateringen.": "Streaks and cubes are tracked from this update onward.", "Profil": "Profile", "BANA": "LEVEL", "Frivillig testannons från Google AdMob. Internet behövs.": "Optional Google AdMob test ad. Internet required.", "Webbdemo • Simulerad annons i 3 sekunder.": "Web demo • Three-second simulated ad.", "Visa testannons": "Watch test ad", "Starta demo": "Start demo", "Hämtar annons": "Loading ad", "Annonsen slutfördes inte. Ingen plats tillagd.": "Ad incomplete. No slot added.", "Ingen annons tillgänglig. Försök senare.": "No ad available. Try later.", "Inga val tillgängliga": "No options available", "KUBER KVAR": "CUBES LEFT", "Tiden är ute": "Time is up", "Vrid fram ett mål": "Rotate to find a target", "av 3 stjärnor": "of 3 stars", "Alla 2 000 banor klara!": "All 2,000 levels complete!", "Bossen besegrad!": "Boss defeated!", "Banan klar!": "Level complete!", "Nästa bana": "Next level", "uppdrag": "missions", "i kombobonus": "combo bonus", "totalt": "total", "mynt": "coins", "kuber": "cubes", "kub": "cube", "kvar": "left", "Sol": "Sun", "Virvel": "Vortex", "Blixt": "Bolt", "Diamantkista": "Diamond chest", "Guldkista": "Gold chest", "Bronskista": "Bronze chest", "Bankarta": "Map", "Dagliga belöningar": "Daily rewards", "Dag": "Day", "Kistan öppnas automatiskt när du klarar banan.": "This chest opens automatically when you clear the level.", "Brons var femte bana · Guld var tionde · Diamant var femtionde": "Bronze every 5 levels · Gold every 10 · Diamond every 50", "Extra laddningar kan användas en gång. Nästa dag börjar kl. 00.00 UTC.": "Extra charges are single-use. The next day starts at midnight UTC.", "Dagens gåva hämtad": "Daily gift collected", "Hämta gåvan": "Claim gift", "Synka kontot först": "Sync your account first", "Hämtar": "Loading", "Ladda om och försök igen": "Reload and try again", "Visa resultat": "Results", "Spela bana": "Play level", "Alla banor klara": "All levels complete", "Bana": "Level", "Spela": "Play", "Testköp återställt": "Test purchase restored", "Kunde inte bekräfta köpet. Kontrollera betalnings-ID och Pi-konto.": "Could not verify purchase. Check the payment ID and Pi account.", "Dra med fingret för att vrida masken. Kanonerna kan träffa alla synliga kuber i samma färg, även genom hål och längs kanterna. Välj en kanon i översta raden. Du har tre platser. En kanon ligger kvar tills skotten är slut, även om färgen finns först längre in. Nästa kanon i samma kolumn flyttas fram. Om alla platser är upptagna och ingen kan skjuta har du fem till nio sekunder på dig att vrida fram ett mål. Var tionde bana är en bossbana med extra lager och fler färger. Din bästa svit ger 10, 25 eller 50 extra mynt vid 10, 25 eller 50 träffar. Du får en stjärna för att klara banan och en till vid 25 respektive 50 träffar i följd. Varje siffra visar hur många skott som finns kvar.": "Drag to rotate the mask. Pick a cannon in the top row to hit visible cubes of its color, even through gaps. Each of your three slots stays occupied until its cannon runs out of shots. The next cannon in that column moves up. If all slots are full and no cannon can fire, rotate to find a target within five to nine seconds. Every tenth level is a boss with more layers and colors. Your best streak earns 10, 25 or 50 extra coins at 10, 25 or 50 hits. Earn one star for winning and another at 25 and 50 consecutive hits. Cannon numbers show remaining shots.", "Vid Pi-inloggning lagras ditt Pi-användar-ID, din bana, ditt valda namn, avatar, statistik, uppdrag, dina mynt, uppgraderingar och betalnings-ID hos Turso. Gästspel och väntande ändringar sparas på enheten. Första gången ett nytt konto ansluts importeras den här enhetens gästframsteg om de inte redan importerats. Mobilappen erbjuder frivilliga testannonser via Google AdMob. Google kan behandla IP-adress, enhetsidentifierare, annonsinteraktioner och diagnostik. Webbdemon visar inga riktiga annonser. Du kan rensa inställningen genom att ta bort appens data.": "When you sign in with Pi, Turso stores your Pi user ID, level, chosen name, avatar, stats, missions, coins, upgrades and payment IDs. Guest progress and pending changes are stored locally. New accounts import guest progress once per device. The mobile app offers optional Google AdMob test ads. Google may process your IP address, device IDs, ad interactions and diagnostics. The web demo has no real ads. Clear app data to reset preferences.", "Hoppa över": "Skip", "Till startsidan? Pågående bana börjar om.": "Go home? This resets the current level.", "Ladda om spelet och hämta senaste sparningen?": "Reload the latest save?", "Pi-betalningens identifierare (Payment ID). Ange aldrig din lösenfras eller API-nyckel.": "Pi payment ID. Never enter your passphrase or API key."}
+Object.assign(words,{"Kristallhamnen": "Crystal Harbor", "Rubinm\u00e5nen": "Ruby Moon", "Stormpasset": "Storm Pass", "Safirgrottan": "Sapphire Cave", "Drakskogen": "Dragon Forest", "B\u00e4rnstens\u00f6n": "Amber Isle", "Tidvattenriket": "Tidal Kingdom", "Violettdimman": "Violet Mist", "Ljusbron": "Light Bridge", "Stj\u00e4rnporten": "Star Gate", "Asktronen": "Ash Throne", "M\u00e5nisarna": "Lunar Ice", "Orkid\u00e9dalen": "Orchid Valley", "Solruinerna": "Sun Ruins", "P\u00e4rlhavet": "Pearl Sea", "Skugglandet": "Shadowlands", "Kometstaden": "Comet City", "Nebulosan": "Nebula", "Eldkronan": "Fire Crown", "Gryningstoppen": "Dawn Summit"})
+const phrase=new RegExp('(?<![a-zA-ZåäöÅÄÖ])(?:'+Object.keys(words).sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![a-zA-ZåäöÅÄÖ])','g')
+function tr(s){return english?s.replace(phrase,k=>words[k]):s}
+function localize(n){
+ if(n.nodeType===3){
+  if(n.parentElement?.tagName==='BDI')return
+  if(n.parentElement?.id==='playerBtn'&&profile.nick)return
+  const text=tr(n.data)
+  if(text!==n.data)n.data=text
+ }else if(n.nodeType===1&&n.namespaceURI!=='http://www.w3.org/2000/svg'){
+  for(const key of ['aria-label','placeholder']){
+   const v=n.getAttribute(key)
+   if(v&&tr(v)!==v)n.setAttribute(key,tr(v))
+  }
+  for(const child of n.childNodes)localize(child)
+ }
+}
+function bootLanguage(){
+ const root=document.querySelector('main')
+ document.querySelector('#language').textContent=english?'SV':'EN'
+ document.querySelector('#language').onclick=()=>{
+  try{localStorage.setItem(prefKey,english?'sv':'en');location.reload()}catch{alert(english?'Allow storage to change language':'Tillåt lagring för att byta språk')}
+ }
+ if(!english)return
+ localize(root)
+ new MutationObserver(records=>{
+  for(const r of records){
+   if(r.type==='childList'){for(const n of r.addedNodes)localize(n)}
+   else localize(r.target)
+  }
+ }).observe(root,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','placeholder']})
+}
+const coach=document.querySelector('#coach')
+let coaching=false,turned=0,firedOnce=false,coachDone=false
+try{coachDone=!!localStorage.getItem('kovaDemo.tour')}catch{}
+function endCoach(){
+ coaching=false;coach.hidden=true;coachDone=true
+ try{localStorage.setItem('kovaDemo.tour','1')}catch{}
+}
+function coachText(){
+ if(!coaching)return
+ if(turned>=22&&firedOnce){endCoach();return}
+ coach.firstElementChild.textContent=turned<22?(english?'Drag the mask to rotate it':'Dra på masken för att vrida den'):(english?'Tap a top cannon matching a visible cube':'Välj en kanon överst som matchar en kub')
+}
+function startCoach(){
+ coaching=level===0&&!coachDone&&!arena.classList.contains('intro')
+ turned=0;firedOnce=false;coach.hidden=!coaching;coachText()
+}
+function grace(){return [9000,8500,8000,7500,7000,6500,6000,5500,5000,5000][level]||5000}
+
+const cv=document.querySelector('canvas'),ctx=cv.getContext('2d'),colors=['#ffc18b','#fff9eb','#262342','#e52c35','#5ac636','#155bb8','#ffd439','#a14beb','#663d30']
+const models=['Virello', 'Raukron', 'Ziltra', 'Solmira', 'Iskyr', 'Nattvi', 'Grönvalv', 'Djupis', 'Glödra']
+const inks=['#f7ac78','#ffffff','#11101c','#dc1022','#96c83a','#1854ab','#ffbf23','#842bba','#525268','#a9b9dc','#ffed12','#212e60','#97481e','#f177e9','#16d6bd']
+colors.splice(0,colors.length,...inks)
+function drawMask(n){
+ // Draw mirrored armor plates on a 30 x 30 grid, then build a one-voxel rim.
+ const el=document.createElement('canvas');el.width=el.height=240
+ const g=el.getContext('2d'),grid=Array.from({length:30},()=>Array(30).fill(-1))
+ function plate(color,...p){
+  const path=new Path2D()
+  for(let j=0;j<p.length;j+=2)path.lineTo(p[j],p[j+1])
+  path.closePath()
+  for(let y=0;y<30;y++)for(let x=0;x<15;x++)if(g.isPointInPath(path,x+.5,y+.5))grid[y][x]=grid[y][29-x]=color
+ }
+ function disk(color,x,y,r){
+  for(let j=0;j<30;j++)for(let k=0;k<15;k++)if(Math.hypot(k+.5-x,j+.5-y)<=r)grid[j][k]=grid[j][29-k]=color
+ }
+ const k=2,w=1,t=14,y=6,p=7,r=3,b=5,s=9,f=13,v=4,d=11
+ switch(n){
+ case 0: // storm owl
+  plate(b,1,3,9,7,15,4,15,27,10,26,4,21,2,13)
+  plate(t,1,3,9,6,15,11,15,16,7,11,3,10)
+  plate(w,2,4,9,7,12,11,7,8)
+  plate(d,2,14,8,19,13,20,15,27,10,25,5,21)
+  disk(k,9,15,5.5);disk(t,9,15,4);disk(k,9,15,2.5);disk(w,8,14,1.4)
+  plate(b,2,9,9,10,15,15,15,17,7,12,4,12)
+  plate(y,12,18,15,15,15,24)
+  plate(t,4,18,10,22,6,21,9,24,5,22)
+  plate(k,11,7,15,3,15,12);plate(y,13,7,15,5,15,10)
+  break
+ case 1: // basalt ram
+  plate(8,5,7,15,5,15,27,9,27,5,21)
+  disk(y,7,11,6.5);disk(12,7,11,4.6);disk(k,7,11,3);disk(y,7,12,1.6)
+  plate(12,8,11,12,5,15,3,15,25,10,24)
+  plate(y,10,10,13,6,15,5,15,13,13,10)
+  plate(k,6,15,14,17,14,20,9,20)
+  plate(10,8,16,13,18,10,19)
+  plate(8,5,17,11,21,15,20,15,27,10,26,7,23)
+  plate(k,9,22,13,23,13,25,10,24)
+  plate(y,6,20,9,22,9,25,6,23)
+  break
+ case 2: // lightning skate
+  plate(p,2,11,8,7,11,3,15,8,15,27,9,24,6,20)
+  plate(d,1,6,12,12,15,11,15,20,9,18,4,15)
+  plate(y,1,5,10,10,7,10,14,14,6,13,8,12,3,11)
+  plate(k,3,13,15,15,15,21,9,19)
+  plate(t,6,15,15,16,15,18,9,17)
+  plate(w,9,15,14,16,13,17)
+  plate(p,2,17,8,20,12,26,6,23)
+  plate(f,4,19,10,22,7,22)
+  plate(y,11,21,15,20,13,23,15,23,15,27)
+  break
+ case 3: // sunbird
+  plate(3,3,11,9,8,15,2,15,28,8,23)
+  plate(y,1,8,7,10,6,4,12,9,15,3,15,15,7,13)
+  plate(12,1,14,11,17,15,21,15,27,8,24,10,22,4,21,7,19)
+  disk(k,15,11,4);disk(y,15,11,3);disk(w,15,11,1.6)
+  plate(k,3,12,12,15,15,18,9,19,6,17)
+  plate(w,6,14,13,17,9,17)
+  plate(y,12,19,15,16,15,27)
+  plate(10,4,18,10,20,8,21)
+  break
+ case 4: // ice crown
+  plate(b,3,5,9,10,15,1,15,28,7,24,4,17)
+  plate(s,6,11,9,3,12,8,15,5,15,20)
+  plate(t,2,6,10,12,15,16,15,28,11,24,8,17)
+  plate(w,12,10,15,2,15,16)
+  plate(k,4,12,13,16,13,20,8,19)
+  plate(1,6,14,12,17,9,18)
+  plate(b,3,17,10,21,13,26,6,23)
+  plate(s,4,18,8,20,7,22)
+  plate(d,13,19,15,17,15,25)
+  break
+ case 5: // lunar moth
+  plate(p,2,4,9,6,14,13,15,10,15,25,11,22,6,26,3,22,6,17,2,13)
+  plate(f,3,6,9,8,13,14,7,12,5,14)
+  disk(k,7,10,2.5);disk(t,7,10,1.3)
+  plate(k,4,16,11,12,15,16,15,22,11,19)
+  plate(t,7,16,11,14,13,17,10,18)
+  plate(f,4,21,11,19,6,24)
+  plate(y,10,2,15,9,15,15,13,10)
+  plate(d,12,20,15,18,15,27)
+  disk(y,15,22,1.6)
+  break
+ case 6: // forest guardian
+  plate(4,4,13,10,6,15,8,15,27,8,24)
+  plate(12,2,3,5,8,8,9,8,3,11,10,9,14,5,12,2,9)
+  plate(y,3,6,8,10,8,12,5,10)
+  plate(4,10,8,15,2,15,16)
+  plate(10,13,9,15,5,15,13)
+  plate(k,4,13,12,14,15,17,9,20,6,19)
+  plate(y,7,15,13,16,9,18)
+  plate(t,2,17,11,20,7,24,4,22)
+  plate(4,8,21,15,17,15,28,11,25)
+  plate(k,10,22,15,20,15,23)
+  break
+ case 7: // abyss diver
+  disk(d,15,15,12);disk(8,4,16,3.5);disk(6,4,16,2)
+  disk(t,15,14,10);disk(k,15,14,8)
+  plate(b,9,11,13,8,15,8,15,15,8,15)
+  disk(w,11,11,1.6)
+  plate(t,9,16,15,14,15,17,11,18)
+  plate(s,8,20,15,18,15,27,11,26)
+  disk(k,12,23,3);disk(y,12,23,2);disk(k,12,23,1)
+  plate(y,11,5,13,2,15,2,15,5)
+  break
+ case 8: // ember dragon
+  plate(3,1,3,9,9,15,5,15,28,8,24,4,17)
+  plate(12,2,4,8,10,12,11,6,13)
+  plate(y,2,3,9,10,5,9)
+  plate(3,1,14,9,16,12,23,5,23,7,20,2,20,5,18)
+  plate(k,5,12,14,15,14,19,9,18)
+  plate(10,8,14,12,16,10,17)
+  plate(y,11,8,15,2,15,13)
+  plate(8,8,22,13,18,15,18,15,27,12,27)
+  disk(k,12,22,1.3)
+  plate(w,7,20,10,22,10,25)
+  break
+ }
+ for(let j=0;j<30;j++)for(let i=0;i<30;i++){
+  let c=grid[j][i]
+  if(c<0&&[grid[j][i-1],grid[j][i+1],grid[j-1]?.[i],grid[j+1]?.[i]].some(q=>q>=0))c=k
+  if(c>=0){g.fillStyle=inks[c];g.fillRect(i*8,j*8,8,8)}
+ }
+ return el
+}
+const art=models.map((m,i)=>drawMask(i))
+let level,speed=1,blocks,guns,deck,view,shots,tick,total,drag
+const edge=document.querySelector('#danger'),line=edge.querySelector('rect')
+let deadline=0,pausedAt=0
+function clearCountdown(){
+ deadline=pausedAt=0
+ edge.hidden=true;hint.classList.remove('urgent')
+}
+const LAST=2000,saveKey='kovaDemo.marvel.v1'
+function checkpoint(value){
+ try{
+  if(value!==undefined)localStorage.setItem(saveKey,String(value))
+  const saved=Number(localStorage.getItem(saveKey))
+  return Number.isInteger(saved)&&saved>=0&&saved<=LAST?saved:0
+ }catch{return 0}
+}
+function randomFor(seed){
+ let state=seed
+ return limit=>{
+  state=(Math.imul(state,1664525)+1013904223)>>>0
+  return Math.floor(state/4294967296*limit)
+ }
+}
+function shuffle(items,roll){
+ for(let i=items.length-1;i>0;i--){
+  const j=roll(i+1)
+  ;[items[i],items[j]]=[items[j],items[i]]
+ }
+ return items
+}
+// Each chapter contains all nine masks followed by one tougher rematch.
+const campaign=[]
+for(let chapter=0;chapter<LAST/10;chapter++){
+ const order=[...models.keys()]
+ if(chapter)shuffle(order,randomFor(chapter*31297))
+ if(order[0]===campaign.at(-1)) [order[0],order[1]]=[order[1],order[0]]
+ const boss=chapter%models.length
+ if(order.at(-1)===boss)[order[8],order[5]]=[order[5],order[8]]
+ if(chapter>=100){
+  const bonus=9+(chapter-100)%3
+  order[0]=bonus
+  if((chapter+1)%5===0){campaign.push(...order,9+(bonus-7)%3);continue}
+ }
+ campaign.push(...order,boss)
+}
+const optionsPanel=document.querySelector('#options'),powers=[...document.querySelectorAll('#powers button')]
+const descriptions=['Virello · Fånga upp till 24 sammanhängande kuber av samma färg','Raukron · Krossa synliga kuber inom tre kubers radie','Ziltra · Träffa tre grupper med upp till fem kuber i varje','Solmira · Ta bort vald färg i hela det träffade lagret']
+let charges,autoSpin=true
+function showPowers(){
+ powers.slice(0,4).forEach((button,i)=>{
+  button.querySelector('b').textContent=charges[i]
+  button.disabled=!charges[i]
+  button.title=descriptions[i]
+  button.setAttribute('aria-label',descriptions[i]+', '+charges[i]+' kvar')
+ })
+}
+let armed=-1,tapOrigin=null,heroFx=null
+const moveNames=['Virvelvind','Bergstöt','Blixtkedja','Solstråle']
+function arm(i){
+ armed=i
+ powers.slice(0,4).forEach((el,k)=>{
+  el.classList.toggle('live',k===i)
+  el.setAttribute('aria-pressed',String(k===i))
+ })
+ if(i>=0){
+  stopSpin()
+  hint.textContent=moveNames[i]+' · Tryck på '+(i===3?'en färg':'masken')
+ }
+}
+function usePower(i){
+ if(!charges[i]||modal.open)return
+ unlockSound()
+ arm(armed===i?-1:i)
+ noticeUntil=0
+ if(armed<0)aimHelp()
+}
+const distance2=(a,b)=>(a.x-b.x)**2+(a.y-b.y)**2+(a.z-b.z)**2
+function chooseTargets(i,b,pool){
+ if(i===3)return pool.filter(v=>v.c===b.c&&v.layer===b.layer)
+ if(i===0){
+  const web=[b],seen=new Set(web)
+  for(const v of web)for(const n of v.neighbors){
+   if(n&&!n.gone&&!n.pending&&n.c===b.c&&!seen.has(n)){
+    web.push(n);seen.add(n)
+    if(web.length===24)return web
+   }
+  }
+  return web
+ }
+ if(i===1){
+  // Count visible pixels from the current frame, before any cubes disappear.
+  const surface=new Set([b]),pixels=new Map()
+  const cx=Math.round(b.cx),cy=Math.round(b.cy)
+  for(let y=Math.max(0,cy-68);y<=Math.min(743,cy+68);y++){
+   for(let x=Math.max(0,cx-68);x<=Math.min(799,cx+68);x++){
+    const v=blocks[owner[y*800+x]-1]
+    if(!v||v.pending||surface.has(v)||distance2(v,b)>9)continue
+    const n=(pixels.get(v)||0)+1
+    if(n>=16)surface.add(v)
+    else pixels.set(v,n)
+   }
+  }
+  return [...surface]
+ }
+ const victims=[],centres=[]
+ let centre=b
+ for(let k=0;k<3&&pool.length;k++){
+  centres.push(centre)
+  pool.sort((x,y)=>distance2(x,centre)-distance2(y,centre))
+  victims.push(...pool.splice(0,5))
+  let best=-1
+  for(const v of pool){
+   const score=Math.min(...centres.map(c=>distance2(v,c)))+(v.visibleStamp===lastScanStamp?2000:0)
+   if(score>best){best=score;centre=v}
+  }
+ }
+ return victims
+}
+let lastScanStamp=0
+function powerHit(e){
+ const rect=cv.getBoundingClientRect()
+ const x=Math.floor((e.clientX-rect.left)*800/rect.width),y=Math.floor((e.clientY-rect.top)*744/rect.height)
+ let best=33**2,b
+ for(let j=Math.max(0,y-32);j<=Math.min(743,y+32);j++)
+ for(let k=Math.max(0,x-32);k<=Math.min(799,x+32);k++){
+  const v=blocks[owner[j*800+k]-1],d=(x-k)**2+(y-j)**2
+  if(v&&!v.pending&&d<best){best=d;b=v}
+ }
+ if(!b||!charges[armed]||modal.open)return
+ const i=armed
+ const victims=chooseTargets(i,b,blocks.filter(v=>!v.pending))
+ // In-flight rounds already have reserved targets. Retire only unspent matching rounds.
+ const counts=new Map()
+ for(const v of victims)counts.set(v.c,(counts.get(v.c)||0)+1)
+ for(const g of [...guns,...deck.flat().sort((a,b)=>a.layer-b.layer)]){
+  if(!g||!counts.has(g.c))continue
+  const n=Math.min(g.a,counts.get(g.c))
+  g.a-=n;counts.set(g.c,counts.get(g.c)-n)
+ }
+ guns=guns.map(g=>g?.a?g:null)
+ deck=deck.map(q=>q.filter(g=>g.a))
+ const project=v=>view.slice(0,2).map(([a,b,c],k)=>(k?352:400)+16.8*(a*v.x+b*v.y+c*v.z))
+ const t=performance.now()
+ heroFx={i,t,points:victims.map(project),center:project(b),color:colors[b.c]}
+ victims.forEach(v=>v.gone=true)
+ blocks=blocks.filter(v=>!v.gone)
+ owner.fill(0)
+ usedPower=true;charges[i]--
+ if(charges[i]<profile.stock[i]){profile.stock[i]--;saveProfile({type:'spend',i})}
+ arm(-1);clearCountdown();showPowers()
+ noticeUntil=t+1400
+ hint.textContent=moveNames[i]+' · '+victims.length+(victims.length===1?' kub':' kuber')
+ showRun(t,victims.length);buzz(t,true);playEffect(1);lastPose=null;previewAt=0
+ refresh()
+ if(!blocks.length)finish(true)
+}
+function drawHero(t){
+ if(!heroFx)return
+ const {i,points,center:[x,y],color}=heroFx
+ const u=Math.max(0,(t-heroFx.t)/(reduced.matches?180:620))
+ if(u>=1){heroFx=null;return}
+ ctx.save();ctx.globalAlpha=1-u*u
+ ctx.strokeStyle=['#82ffff','#ffb547','#efbaff','#ffd355'][i]
+ ctx.fillStyle=color;ctx.lineWidth=4;ctx.lineCap='round'
+ function line(a,b,c,d){ctx.beginPath();ctx.moveTo(a,b);ctx.lineTo(c,d);ctx.stroke()}
+ function ring(a,b,r){ctx.beginPath();ctx.arc(a,b,r,0,7);ctx.stroke()}
+ if(!reduced.matches){
+  ctx.save()
+  ctx.lineWidth=8*(1-u);ctx.shadowColor=ctx.strokeStyle;ctx.shadowBlur=12
+  const fade=1-u
+  if(i===0){
+   ctx.translate(x,y);ctx.rotate(7*u)
+   for(let j=0;j<5;j++){
+    ctx.rotate(Math.PI*.4);ctx.beginPath();ctx.moveTo(0,0)
+    ctx.bezierCurveTo(-90*fade,60,40,175*fade,170*fade,0);ctx.stroke()
+   }
+  }else if(i===1){
+   for(let j=0;j<9;j++){
+    const a=j*2.4
+    ctx.beginPath();ctx.moveTo(x,y)
+    for(let m=1;m<=6;m++){
+     const d=m*(14+21*u),angle=a+.105*Math.sin(m*9+j)
+     ctx.lineTo(x+d*Math.cos(angle),y+d*Math.sin(angle))
+    }
+    ctx.stroke()
+   }
+  }else if(i===2){
+   for(const p of points.slice(0,16))ring(...p,5+24*u)
+  }else{
+   const glow=ctx.createRadialGradient(x,y,0,x,y,145)
+   glow.addColorStop(0,'#fffed9');glow.addColorStop(1,'#ff940000')
+   ctx.fillStyle=glow;ctx.fillRect(x-145,y-145,290,290)
+   ctx.translate(x,y);ctx.rotate(u*.6)
+   for(let j=0;j<16;j++){ctx.rotate(Math.PI/8);line(0,30,0,(j%2?95:165)*fade+32)}
+  }
+  ctx.restore()
+ }
+ if(reduced.matches)ring(x,y,38)
+ else if(i===0){
+  for(const [a,b] of points){
+   line(x,y,a,b);ctx.fillRect(a+(x-a)*u-6,b+(y-b)*u-6,12,12)
+  }
+  for(let k=0;k<3;k++){
+   const a=k*2.094+u*6
+   ctx.beginPath();ctx.arc(x,y,95*(1-u)+8,a,a+1.6);ctx.stroke()
+  }
+ }else if(i===1){
+  for(const [a,b] of points){
+   const size=10*(1-u)
+   ctx.fillRect(a+(a-x)*u-size/2,b+(b-y)*u+65*u*u-size/2,size,size)
+  }
+  ctx.lineWidth=10*(1-u);ring(x,y,70*Math.sqrt(u));ring(x,y,52*u)
+  for(let k=0;k<12;k++){
+   const a=k*.524,r=14+u*58
+   line(x+r*Math.cos(a),y+r*Math.sin(a),x+1.4*r*Math.cos(a),y+1.4*r*Math.sin(a))
+  }
+ }else if(i===2){
+  const path=[[400,725],points[0],points[5],points[10],[400,725]].filter(Boolean)
+  const n=u*(path.length-1),k=Math.floor(n),f=n-k
+  const [a,b]=path[k].map((v,j)=>v+(path[k+1][j]-v)*f)
+  line(...path[k],a,b)
+  ctx.strokeStyle='#ffe859';ctx.lineWidth=7
+  for(let q=0;q<=k;q++){
+   const [sx,sy]=path[q],[ex,ey]=q===k?[a,b]:path[q+1]
+   ctx.beginPath();ctx.moveTo(sx,sy)
+   for(let h=1;h<8;h++)ctx.lineTo(sx+(ex-sx)*h/8+12*Math.sin(h*22+u*14),sy+(ey-sy)*h/8)
+   ctx.lineTo(ex,ey);ctx.stroke()
+  }
+  ctx.fillStyle='#fff79f';ctx.beginPath();ctx.arc(a,b,13,0,7);ctx.fill()
+ }else{
+  ctx.lineWidth=18;line(400,740,x,y);ctx.strokeStyle='white';ctx.lineWidth=5;line(400,740,x,y)
+  for(const [a,b] of points)ctx.fillRect(a-7,b-7,14,14)
+  ring(x,y,90*u)
+ }
+ ctx.restore()
+}
+function refreshSettingsLabels(){
+ document.querySelector('#volume').textContent=soundOn?'Ljud på':'Ljud av'
+ document.querySelector('#spin').textContent=autoSpin?'Automatisk rotation på':'Automatisk rotation av'
+}
+autoSpin=!matchMedia('(prefers-reduced-motion: reduce)').matches
+document.querySelector('#volume').onclick=()=>{speaker.click();refreshSettingsLabels()}
+document.querySelector('#spin').onclick=()=>{autoSpin=!autoSpin;refreshSettingsLabels()}
+document.querySelector('#guide').innerHTML='Välj en kraft och tryck på masken. Tryck på ikonen igen för att avbryta.<br><br>'+descriptions.join('<br>')+'<br><br>Du börjar utan laddningar. Köp uppgraderingar med spelmynt för att få laddningar vid varje försök.'
+powers.forEach((button,i)=>button.onclick=()=>{
+ if(i===4){refreshSettingsLabels();optionsPanel.showModal()}
+ else usePower(i)
+})
+const shopPanel=document.querySelector('#shop'),wallet=document.querySelector('#wallet')
+
+const week=[[100],[0,0],[300],[0,1],[500],[0,2],[700,0,1,2,3]]
+function treasure(n){return n%50===0?[500,0,1,2,3]:n%10===0?[200,3]:[50,0]}
+function grantReward(p,[gold,...items]){
+ p.coins+=gold
+ for(const i of items)p.stock[i]++
+}
+function dailyGift(p,day){
+ if(p.lastDay>=day)return false
+ grantReward(p,week[p.calendar])
+ p.calendar=(p.calendar+1)%7
+ p.lastDay=day
+ return true
+}
+const goals=[3,1000,1],payouts=[[150],[75],[0,1]]
+function victories(p){return Math.max(p.stage,p.wins||0)}
+function bossTier(p){return [25,100,250].filter(n=>victories(p)>=n).length}
+function available(p,i){return i<9||[p.perfect>=5,victories(p)>=25,victories(p)>=100][i-9]}
+function badges(p){
+ const v=victories(p)
+ return [v>=1,p.record>=50,v>=50,p.perfect>=1,p.perfect>=5,v>=25,p.smashed>=25000,v>=100,p.perfect>=25,v>=250]
+}
+const badgeGold=[25,50,150,25,75,100,75,250,150,500]
+function claimBadges(p){
+ let gold=0
+ badges(p).forEach((on,i)=>{if(on&&!(p.claimed & (1<<i))){p.claimed=(p.claimed||0)|(1<<i);gold+=badgeGold[i]}})
+ p.coins+=gold
+ return gold
+}
+function withStock(p){return {stock:[0,0,0,0],calendar:0,lastDay:0,nick:'',avatar:0,wins:p.stage,record:0,smashed:0,perfect:0,...p}}
+function missionCounts(p,day){return p.taskDay===day?p.tasks:[0,0,0]}
+function trackWin(p,c,day){
+ p.wins++
+ p.record=Math.max(p.record,c.bestRun||0)
+ const cubes=Number.isInteger(c.cubes)&&c.cubes>0&&c.cubes<=9900?c.cubes:0
+ p.smashed+=cubes
+ if(c.clean===true)p.perfect++
+ if(c.day!==day)return []
+ const done=[],counts=missionCounts(p,day)
+ p.taskDay=day
+ p.tasks=counts.map((n,i)=>{
+  const value=Math.min(goals[i],n+[1,cubes,Number(c.clean===true)][i])
+  if(n<goals[i]&&value===goals[i]){grantReward(p,payouts[i]);done.push(i)}
+  return value
+ })
+ return done
+}
+
+let profile={stage:checkpoint(),coins:0,ranks:[0,0,0,0]}
+try{
+ const data=JSON.parse(localStorage.getItem(saveKey+'.profile'))
+ if(data&&Number.isSafeInteger(data.coins)&&data.coins>=0&&Number.isInteger(data.stage)&&data.stage>=0&&data.stage<=LAST&&Array.isArray(data.ranks)&&data.ranks.length===4&&data.ranks.every(x=>Number.isInteger(x)&&x>=0&&x<=3))profile=data
+}catch{}
+const cloudLabel=document.querySelector('#cloudLabel')
+let accountUid='',revision=0,jobs=[],writing=false,conflict=false
+profile=withStock(profile)
+const guest=structuredClone(profile)
+function queueKey(){return saveKey+'.pending.'+accountUid}
+function cacheQueue(){
+ try{localStorage.setItem(queueKey(),JSON.stringify(jobs))}catch{}
+}
+async function callPi(body){
+ const response=await fetch('/pi',{method:'POST',headers:{Authorization:'Bearer '+piToken,'Content-Type':'application/json'},body:JSON.stringify(body),keepalive:true,signal:AbortSignal.timeout(30000)})
+ if(!response.ok)throw Object.assign(new Error(),{status:response.status})
+ return response.json()
+}
+function syncLabel(msg){
+ cloudLabel.textContent=msg
+ document.querySelector('#cloudWarning').hidden=!jobs.length
+ document.querySelector('#cloudWarning').textContent=msg
+}
+async function flush(){
+ if(!piToken){syncLabel('Anslut igen · Ladda om');return}
+ if(writing||!accountUid||conflict)return
+ writing=true
+ try{
+  while(jobs.length){
+   syncLabel('Sparar …')
+   await callPi({action:'save',owner:accountUid,...jobs[0]})
+   jobs.shift()
+   cacheQueue()
+  }
+  syncLabel('✓ Sparat på Pi-kontot')
+ }catch(e){
+  conflict=e.status===409
+  syncLabel(conflict?'Kontot har ändrats · Ladda om':'Ej synkat · Tryck här')
+ }finally{writing=false}
+}
+addEventListener('online',flush)
+function saveProfile(change){
+ if(accountUid){
+  jobs.push({rev:revision++,change})
+  cacheQueue()
+  flush()
+ }else{
+  try{localStorage.setItem(saveKey+'.profile',JSON.stringify(profile))}
+  catch{document.querySelector('#storageWarning').hidden=false}
+ }
+ updateBalance()
+}
+async function loadAccount(){
+ let legacy
+ try{if(!localStorage.getItem(saveKey+'.imported'))legacy=guest}catch{}
+ const data=await callPi({action:'load',change:legacy})
+ if(!data.uid||!data.state)throw Error()
+ if(playingRound){saveRound();playingRound=false;arena.classList.add("intro")}
+ accountUid=data.uid
+ revision=data.rev
+ profile=withStock(data.state)
+ piOwned.fill(0)
+ data.items.forEach(i=>piOwned[i]=1)
+ jobs=[]
+ try{
+  localStorage.setItem(saveKey+'.imported','1')
+  jobs=JSON.parse(localStorage.getItem(queueKey())||'[]').filter(j=>j.rev>=revision)
+ }catch{jobs=[]}
+ conflict=false
+ writing=true
+ try{
+  while(jobs.length){
+   const data=await callPi({action:'save',owner:accountUid,...jobs[0]})
+   profile=withStock(data.state)
+   revision=data.rev
+   jobs.shift()
+  }
+ }finally{writing=false;cacheQueue()}
+ updateBalance()
+ drawLanding()
+ syncLabel('✓ Sparat på Pi-kontot')
+}
+function updateBalance(){
+ document.querySelector('#summaryLine').textContent=profile.stage+' av 2 000 avklarade  ·  ★ '+profile.coins+' mynt'
+ wallet.textContent='★ '+profile.coins+' · Uppgradera'
+ shopPanel.querySelector('strong').textContent='★ '+profile.coins+' mynt'
+}
+updateBalance()
+const piEnabled=false
+const piOwned=[0,0,0,0],piStatus=document.querySelector('#piStatus'),piLogin=document.querySelector('#piLogin')
+if(piEnabled)piStatus.textContent='Testnet · Endast test-Pi'
+let piInitialized=false
+let piToken='',piBusy=false,piMode=false
+async function piRequest(action,id,txid){
+ const response=await fetch('/pi',{method:'POST',headers:{Authorization:'Bearer '+piToken,'Content-Type':'application/json'},body:JSON.stringify({action,id,txid,owner:accountUid})})
+ if(!response.ok)throw Object.assign(new Error(),{status:response.status})
+ const items=await response.json()
+ piOwned.forEach((old,i)=>{
+  piOwned[i]=Number(items.includes(i))
+  charges[i]=Math.max(0,charges[i]+piOwned[i]-old)
+ })
+ showPowers()
+}
+function piEnd(message){
+ document.querySelector("#playerBtn").disabled=false
+ piBusy=false
+ piStatus.textContent=message
+ piLogin.disabled=false
+ beginButton.disabled=!accountUid&&piBusy
+ if(!accountUid)cloudLabel.textContent='Gäst · Anslut Pi för att synka'
+ else if(!piToken)cloudLabel.textContent='Anslut Pi igen för att synka'
+ renderShop()
+}
+const piError=()=>piEnd('Kunde inte verifiera köpet. Anslut igen för att kontrollera det.')
+let openingPi=true
+piLogin.onclick=async()=>{
+ const firstLogin=openingPi;openingPi=false
+ if(!piEnabled||piBusy||writing)return
+ piBusy=true
+ piLogin.disabled=true
+ document.querySelector("#playerBtn").disabled=true
+ beginButton.disabled=true
+ cloudLabel.textContent='Ansluter Pi …'
+ let step='Pi SDK'
+ piStatus.textContent='Startar Pi · Testnet …'
+ renderShop()
+ try{
+  if(!window.Pi){
+   await new Promise((ok,fail)=>{
+    const script=document.createElement('script')
+    script.src='https://sdk.minepi.com/pi-sdk.js'
+    script.onload=ok;script.onerror=fail;setTimeout(fail,20000);document.head.append(script)
+   })
+  }
+  if(!piInitialized){
+   await Pi.init({version:'2.0',sandbox:true})
+   piInitialized=true
+  }
+  step='Pi-inloggning'
+  piStatus.textContent='Väntar på Pi …'
+  const pending=[]
+  const auth=await Promise.race([Pi.authenticate(['payments'],p=>pending.push(p)),new Promise((_,reject)=>setTimeout(reject,60000))])
+  if(!auth?.accessToken)throw Error()
+  piToken=auth.accessToken
+  step='Hämta köp'
+  piStatus.textContent='Kontrollerar kontot …'
+  await loadAccount()
+  step='Tidigare testköp'
+  for(const p of pending)if(p.transaction?.txid)await piRequest('complete',p.identifier,p.transaction.txid)
+  piLogin.textContent='Uppdatera köp'
+  piEnd('Ansluten · Endast test-Pi')
+  if(firstLogin)resumeOnOpen()
+ }catch(error){
+  piToken=''
+  if(accountUid&&jobs.length){drawLanding();syncLabel('Ej synkat · Ladda om');conflict=true}
+  piLogin.textContent='Anslut Pi · Testnet'
+  piEnd(step+' misslyckades'+(Number.isInteger(error?.status)?' (HTTP '+error.status+')':'')+'. Försök igen.')
+ }
+}
+function buyPi(item){
+ if(!piEnabled||!piToken||piBusy||piOwned[item])return
+ piBusy=true
+ piLogin.disabled=true
+ renderShop()
+ try{
+  Pi.createPayment({amount:(item+1)/10,memo:'Maskora +1 · '+descriptions[item].split(' · ')[0],metadata:{item}},{
+   onReadyForServerApproval:id=>piRequest('approve',id).catch(piError),
+   onReadyForServerCompletion:(id,tx)=>piRequest('complete',id,tx).then(()=>piEnd('Testköpet är klart.')).catch(piError),
+   onCancel:()=>piEnd('Avbrutet'),onError:piError
+  }).catch(piError)
+ }catch{piError()}
+}
+
+function renderShop(){
+ shopPanel.querySelector('h2').textContent=piMode?'Maskkrafter · π':'Maskkrafter'
+ document.querySelector('#piBox').hidden=!piMode
+ piLogin.hidden=!piEnabled
+ const details=document.querySelector('#accountDetails')
+ details.hidden=!piToken||piBusy
+ details.querySelector('input').value=accountUid
+ document.querySelector('#restorePi').hidden=!piToken||piBusy
+ document.querySelector('#coinNote').hidden=piMode
+ shopPanel.querySelector('strong').hidden=piMode
+
+
+ const rows=shopPanel.querySelector('section')
+ rows.replaceChildren()
+ profile.ranks.forEach((rank,i)=>{
+  const cost=[[100,200,400],[150,300,600],[200,400,800],[250,500,1000]][i][rank],row=document.createElement('button')
+  const icon=powers[i].querySelector('svg').cloneNode(true)
+  icon.querySelector('[id]')?.removeAttribute('id')
+  const name=document.createElement('span'),price=document.createElement('b')
+  name.textContent=descriptions[i].split(' · ')[0]
+  const detail=document.createElement('small')
+  detail.textContent=rank+(rank===1?' laddning':' laddningar')+(cost?' → '+(rank+1):'')
+  name.append(detail)
+  price.textContent=cost?'★ '+cost:'MAX'
+  row.append(icon,name,price)
+  row.disabled=!cost||profile.coins<cost
+  row.onclick=()=>{
+   if(!cost||profile.coins<cost||profile.ranks[i]!==rank)return
+   profile.coins-=cost
+   profile.ranks[i]++
+   charges[i]++
+   saveProfile({type:'buy',i});saveRound()
+   showPowers()
+   renderShop()
+  }
+  if(piMode){
+   detail.textContent=descriptions[i].split(' · ')[1]
+   price.textContent=piOwned[i]?'Köpt':'0,'+(i+1)+' π'
+   row.disabled=!piEnabled||!piToken||piBusy||!!piOwned[i]
+   row.onclick=()=>buyPi(i)
+  }
+  rows.append(row)
+ })
+}
+document.querySelector("#homeShop").onclick=wallet.onclick=e=>{piMode=e.currentTarget.id==="homeShop";renderShop();shopPanel.showModal()}
+const arena=document.querySelector('main'),percent=document.querySelector('#percent'),burst=document.querySelector('#burst')
+if(window.self!==window.top)document.body.style.setProperty('--dock','58px')
+const lands=['Storstad','Rymden','Vulkan','Isvärlden','Smaragdskogen','Solöknen','Korallrevet','Måndalen','Neonstaden','Stjärnhavet','Eldbergen','Frosttopparna','Bambudalen','Kopparöknen','Djuphavet','Skymningsdalen','Guldstaden','Galaxen','Obsidianberget','Norrskenet']
+const palettes=['182f69 ee907d','110f42 703dbb','4f1030 ff6825','073d73 82ffe9','063748 80d880','663661 ffd26a','042865 14c0b0','271351 b377db','241352 ff47aa','061849 30caed','401736 ffbb40','162864 91cfff','13334a aed451','55143e f0984c','0b1442 188bc6','3a144d ef7894','412257 ffc947','1f125e e27bff','251139 d73556','101957 53ffd0']
+lands.push(...["Kristallhamnen", "Rubinm\u00e5nen", "Stormpasset", "Safirgrottan", "Drakskogen", "B\u00e4rnstens\u00f6n", "Tidvattenriket", "Violettdimman", "Ljusbron", "Stj\u00e4rnporten", "Asktronen", "M\u00e5nisarna", "Orkid\u00e9dalen", "Solruinerna", "P\u00e4rlhavet", "Skugglandet", "Kometstaden", "Nebulosan", "Eldkronan", "Gryningstoppen"])
+palettes.push(...["153d80 57faff", "600e49 ff4769", "21346e 8087ff", "13277f 42b9ff", "08355a 48ef86", "773148 ffd143", "103763 13ffdd", "442475 ffa9fa", "142477 fca542", "241e73 b776ff", "361440 ec4436", "284794 cafbff", "541464 ed6ce3", "773142 ffb980", "174884 abfff2", "281554 9b50b9", "12274d 50b3fd", "512478 fe80bb", "701835 ffc248", "393893 ffdaab"])
+function regionOf(i){return Math.min(39,Math.floor(i/50))}
+function skyFor(w){const [a,b]=palettes[w].split(' ');return 'linear-gradient(#091533,#'+a+' 30%,#'+b+' 56%,#10214b 56%)'}
+let lastWorld=-1,usedPower=false
+function worldScene(index){
+ const w=regionOf(index),kind=w%8
+ arena.style.setProperty('--sky',skyFor(w))
+ if(w===lastWorld)return
+ lastWorld=w
+ const city=document.querySelector('#city')
+ city.style.filter=kind===0?'hue-rotate('+w*12+'deg)':''
+ if(kind===0){skyline();return}
+ const random=randomFor(51+w*123),accent='#'+palettes[w].split(' ')[1]
+ let svg=''
+ for(let k=0;k<95;k++)svg+='<circle cx="'+random(400)+'" cy="'+(90+random(350))+'" r="'+(kind===6?1+random(5):.4+random(12)/10)+'" fill="#ffffff88"/>'
+ const x=w%3===0?329:58
+ svg+='<circle cx="'+x+'" cy="175" r="35" fill="'+accent+'" opacity=".6"/><circle cx="'+x+'" cy="175" r="30" fill="#fff6c8" opacity=".5"/>'
+ if(kind===1)svg+='<ellipse cx="'+x+'" cy="175" rx="58" ry="10" fill="none" stroke="#facbff" stroke-width="4" transform="rotate(-25 '+x+' 175)"/>'
+ for(let j=0;j<3;j++){
+ const fill=['#24365a77','#17294ecc','#081634'][j]
+ for(let a=-70;a<450;a+=65){
+ const h=kind===1?395+random(40):270+random(80)+j*45
+ svg+='<g transform="translate('+a+' '+h+')" fill="'+fill+'">'
+ if(kind===5||kind===7)svg+='<path d="M-100 200 Q0 -150 100 200Z"/>'
+ else if(kind===4||kind===6){
+ for(let k=-32;k<33;k+=16)svg+='<path transform="translate('+k+' '+random(65)+')" d="M0 0L-16 47H-8L-23 83H-6V200H6V83H23L8 47H16Z"/>'
+ }else{
+ svg+='<path d="M-110 210L-10 0H10L110 210Z"/>'
+ if(kind===3)svg+='<path fill="#ccfaff" d="M-27 36L-10 0H10L27 36L7 23L1 40L-9 20Z"/>'
+ if(kind===2)svg+='<path fill="#ff8d32" d="M-10 0H10L23 29L8 15L16 59L-5 12L-21 25Z"/>'
+ }
+ svg+='</g>'
+ }}
+ city.innerHTML=svg
+}
+const heroes=[...models,'Lunara','Korvax','Aureon']
+function relic(rows,palette){
+ const full=document.createElement('canvas')
+ full.width=full.height=240
+ const grid=rows.split(' '),brush=full.getContext('2d')
+ const colors=[[2,11,7,13,1],[2,5,14,9,1],[2,12,3,6,1]][art.length-9]
+ for(let y=0;y<30;y++)for(let x=0;x<30;x++){
+  const symbol=grid[Math.floor(y*16/30)][Math.floor(Math.min(x,29-x)*16/30)]
+  if(symbol==='.')continue
+  brush.fillStyle=inks[colors[+symbol]]
+  brush.fillRect(x*8,y*8,8,8)
+ }
+ art.push(full)
+ const c=document.createElement('canvas');c.width=c.height=160
+ const g=c.getContext('2d')
+ rows.split(' ').forEach((row,y)=>[...row].forEach((v,x)=>{
+  if(v==='.')return
+  for(const j of [x,15-x]){
+   g.fillStyle=palette[+v];g.fillRect(j*10,y*10,10,10)
+   g.fillStyle='#ffffff25';g.fillRect(j*10,y*10,10,2)
+  }
+ }))
+ return c
+}
+const faces=[...art,
+ relic('........ .0...... .40..... .340..00 .2340034 .2233323 03222222 .0233321 .0144421 .0214411 ..022211 ...01123 ....0234 .....012 ......01 .......0',['#100c32','#461883','#ae4cff','#ff7acc','#fff5d2']),
+ relic('0....... 20...... 320..... 43200000 03212343 .0112321 ..022211 .0123412 .0214412 .0311123 .0232122 ..012131 ...01041 ...02021 ....0011 ......00',['#021531','#035289','#00c6d5','#7affdf','#ffffff']),
+ relic('.......3 .3....34 .43...32 .232.321 ..232213 03122234 .0343223 ..011221 .0321441 ..032111 ...01322 ...01234 ....0132 .....012 ......03 .......0',['#241336','#7f2841','#f4771e','#ffd842','#fffeeb'])
+].map(c=>c.toDataURL())
+function portrait(i,tier=bossTier(profile)){
+ const img=new Image()
+ img.src=faces[i]||faces[0];img.alt=heroes[i]||heroes[0];img.className='portrait tier'+tier
+ return img
+}
+const labels=()=>english?['First win','50 in a row','50 wins','No powers','5 without powers','First boss','25,000 cubes','100 wins','25 without powers','250 wins']:['Första segern','50 i rad','50 segrar','Utan kraft','5 utan kraft','Första bossen','25 000 kuber','100 segrar','25 utan kraft','250 segrar']
+function badgePanel(){
+ const list=badges(profile)
+ let amount=0
+ const cards=list.map((on,i)=>{
+  const paid=!!(profile.claimed&(1<<i))
+  if(on&&!paid)amount+=badgeGold[i]
+  return '<span class="'+(on?'earned':'locked')+'">'+['🏅','⚡','🏆','💎','🌙','👑','🧊','☀️','🔥','🌟'][i]+' '+labels()[i]+'<br>'+(paid?'✓':badgeGold[i]+' ★')+'</span>'
+ }).join('')
+ return '<div id="medalGrid">'+cards+'</div>'+(amount?'<button class="gold" id="claimGold">'+(english?'Collect ':'Hämta ')+amount+' ★</button>':'')
+}
+const taskNames=['Klara tre banor','Förstör 1 000 kuber','Vinn utan maskkraft']
+function missionsView(){
+ const counts=missionCounts(profile,todayUTC())
+ showTrip('<h2>Dagliga uppdrag</h2>'+taskNames.map((name,i)=>`<div class="mission"><b>${name}</b><progress max="${goals[i]}" value="${counts[i]}"></progress>${counts[i]} / ${goals[i]} · ${prizeText(payouts[i])} ${counts[i]===goals[i]?'✓':''}</div>`).join('')+'<p>Endast klarade banor räknas. Belöningen delas ut direkt vid vinst. Nya uppdrag kl. 00.00 UTC.</p>')
+}
+async function ranking(action='ranking',settings=false){
+ const t=(sv,en)=>english?en:sv
+ showTrip('<h2>'+(settings?t('Synlighet','Visibility'):'🏆 '+t('Global topplista','Global ranking'))+'</h2><div id="leaders"></div>')
+ const panel=trip.querySelector('#leaders')
+ if(!piToken||!accountUid){panel.textContent=t('Anslut till Pi för att delta.','Connect to Pi to participate.');return}
+ panel.textContent=t('Hämtar…','Loading…')
+ function add(tag,text){
+  const el=document.createElement(tag)
+  el.textContent=text;panel.append(el);return el
+ }
+ function button(label,fn){const btn=add('button',label);btn.onclick=fn;return btn}
+ try{
+  const {rows,self}=await callPi({action,owner:accountUid})
+  if(!panel.isConnected)return
+  panel.replaceChildren()
+  if(settings){
+   if(self){
+    add('p',(self.hidden?t('Dold','Hidden'):t('Synlig','Visible'))+' · '+self.score+' ★')
+    add('p',t('Du behåller dina poäng och fortsätter samla segrar när du är dold.','You keep your points and earn wins while hidden.'))
+    button(self.hidden?t('Visa mig igen','Show me again'):t('Dölj mig på listan','Hide me from ranking'),()=>ranking(self.hidden?'show':'hide',true))
+    add('p',self.shared?t('Ditt sparade smeknamn och din avatar visas när du är synlig.','Your saved nickname and avatar appear when visible.'):t('Du visas som Spelare #','You appear as Player #')+self.number)
+    button(self.shared?t('Använd bara spelarnummer','Use player number only'):t('Dela smeknamn och avatar','Share nickname and avatar'),()=>{
+     if(!self.shared&&!profile.nick){alert(t('Spara ett smeknamn i profilen först.','Save a nickname in your profile first.'));playerView();return}
+     if(self.shared||confirm(heroes[profile.avatar]+' '+profile.nick+'\n'+t('Visa ditt sparade smeknamn och din avatar för andra spelare? Även framtida ändringar visas.','Show your saved nickname and avatar to other players? Future edits will also be shown.')))ranking(self.shared?'private':'share',true)
+    })
+   }else add('p',t('Gå med i topplistan för att välja synlighet.','Join the ranking to choose visibility.'))
+   button('🏆 '+t('Global topplista','Global ranking'),()=>ranking())
+   return
+  }
+  add('p',t('Testnet · Segrar sedan du gick med','Testnet · Wins since joining'))
+  if(self?.hidden)add('p',t('Du är dold · ','You are hidden · ')+self.score+' ★')
+  const list=add('section','');list.id='scores'
+  if(!rows.length)list.textContent=t('Inga synliga spelare ännu.','No visible players yet.')
+  for(const r of rows){
+   const line=document.createElement('div')
+   if(r.mine)line.className='me'
+   const name=document.createElement('bdi'),score=document.createElement('b')
+   name.textContent=r.nick||t('Spelare #','Player #')+r.number
+   if(r.nick)name.prepend(portrait(r.avatar,r.frame))
+   score.textContent=r.score+' ★'
+   line.append(['','🥇','🥈','🥉'][r.place]||r.place+'.',name)
+   if(r.mine)line.append(t(' (du)',' (you)'))
+   line.append(score);list.append(line)
+  }
+  if(!self){
+   add('p',t('Andra ser ditt spelarnummer och antal segrar.','Others see your player number and win count.'))
+   button(t('Gå med','Join ranking'),()=>ranking('enroll')).className='gold'
+  }
+ }catch{panel.textContent=t('Kunde inte hämta listan. Öppna den igen.','Could not load ranking. Reopen to retry.')}
+}
+function playerView(){
+ if(piBusy&&!accountUid)return
+ const cleared=Math.max(profile.stage,profile.wins||0)
+ showTrip(`<h2>Min profil</h2><button onclick="ranking()">🏆 ${english?'Global ranking':'Global topplista'}</button><button onclick="ranking('ranking',true)">⚙ ${english?'Ranking visibility':'Synlighet på topplistan'}</button><form id="identity"><input maxlength="18" aria-label="Spelarnamn" placeholder="Ditt spelarnamn"><div id="faces">${faces.map((f,i)=>'<button type="button" class="'+(available(profile,i)?'':'sealed')+'" aria-label="'+heroes[i]+'"><img alt="" src="'+f+'"></button>').join('')}</div><output id="heroChoice"></output><button class="gold">Spara profil</button></form><div class="mission">${piEnabled&&!accountUid?(english?"Guest · Connect to Pi for account stats":"Gäst · Anslut Pi för kontostatistik")+"<br>":""}Klarade banor · ${cleared}<br>Bästa svit · ${profile.record}<br>Kuber i segrar · ${profile.smashed}<br>Utan maskkraft · ${profile.perfect}</div><h3>Medaljer</h3><div id="badges">${badgePanel()}</div><p>${english?'Streak = cubes hit less than 0.85 s apart. Win without powers for +20 coins. Boss frames at levels 25, 100 and 250.':'En svit räknar kuber med mindre än 0,85 s mellan träffarna. Vinn utan kraft för +20 mynt. Bossramar på bana 25, 100 och 250.'}</p>`)
+ const claim=trip.querySelector('#claimGold')
+ if(claim)claim.onclick=()=>{
+  const amount=claimBadges(profile)
+  if(!amount)return
+  claim.disabled=true;saveProfile({type:'badges'})
+  trip.querySelector('#badges').innerHTML=badgePanel()+'<div class="sparkBadge">+'+amount+' ★</div>'
+ }
+ const form=trip.querySelector('form'),input=form.querySelector('input'),icons=[...form.querySelectorAll('#faces button')]
+ let avatar=profile.avatar
+ input.value=profile.nick||(english?'Player':'Spelare')
+ function select(n){
+ const out=form.querySelector('output')
+ if(!available(profile,n)){out.textContent='🔒 '+heroes[n]+' · '+labels()[[4,5,7][n-9]];return}
+ avatar=n;out.textContent=heroes[n];icons.forEach(b=>b.classList.remove("tier"+bossTier(profile)));icons[n].classList.add("tier"+bossTier(profile));icons.forEach((b,i)=>b.setAttribute('aria-pressed',i===n))}
+ icons.forEach((b,i)=>b.onclick=()=>select(i));select(avatar)
+ form.onsubmit=e=>{
+  e.preventDefault()
+  const nick=input.value.trim().slice(0,18)||(english?'Player':'Spelare')
+  profile.nick=nick;profile.avatar=avatar;saveProfile({type:'identity',nick,avatar});tiles();trip.close()
+ }
+}
+function skyline(){
+ let seed=822,rand=()=>((seed=seed*16807%2147483647)/2147483647)
+ let shapes=''
+ for(let i=0;i<80;i++)shapes+='<circle fill="#def5ff" opacity="'+(.2+rand()*.7)+'" r="'+(.25+rand()*.65)+'" cx="'+rand()*400+'" cy="'+(110+rand()*205)+'"/>'
+ for(const [layer,color] of ['#475084','#212f61','#0c1a3c'].entries()){
+  for(let x=-5;x<400;){
+   const w=14+Math.floor(rand()*22),y=Math.floor(340+layer*33-rand()*(55+Math.abs(x-200)*.2))
+   shapes+='<path fill="'+color+'" d="M'+x+' 460V'+y+'h5v-6h'+(w-12)+'v6h7V460Z"/>'
+   if(rand()<.35)shapes+='<path stroke="'+color+'" stroke-width="2" d="M'+(x+w/2)+' '+y+'v-27"/>'
+   for(let a=x+4;a<x+w-3;a+=6)for(let b=y+6;b<460;b+=9)if(rand()<.33)shapes+='<rect width="2.6" height="4" fill="'+(rand()<.5?'#ffcb95':'#8bcaff')+'" opacity=".55" x="'+a+'" y="'+b+'"/>'
+   x+=w+rand()*5
+  }
+ }
+ document.querySelector('#city').innerHTML=shapes
+}
+skyline()
+let bestRun=0,run=0,lastHit=-Infinity,visibleColors=new Set(),queueMarkup='',noticeUntil=0
+
+function aimHelp(){
+ guns.forEach((g,i)=>rack.children[i]?.classList.toggle('active',!!g&&visibleColors.has(g.c)))
+ if(armed>=0||deadline||performance.now()<noticeUntil)return
+ noticeUntil=0
+ if(hint.textContent)hint.textContent=''
+
+}
+let buzzAt=0
+function buzz(t,power=false){
+ if(reduced.matches||!navigator.vibrate||(!power&&t-buzzAt<380))return
+ buzzAt=t
+ try{navigator.vibrate(power?[20,30,25]:8)}catch{}
+}
+function celebrate(){
+ if(reduced.matches)return
+ const target=modal.querySelector('#reward strong')
+ const y=target.offsetTop+target.offsetHeight/2-14
+ for(const [i,star] of [...modal.querySelectorAll('#medals span:not(.dim)')].entries())
+  star.animate([{transform:'scale(.2) rotate(-20deg)',opacity:0},{transform:'scale(1.25)',offset:.7},{transform:'none',opacity:1}],{duration:350,delay:i*175,fill:'backwards'})
+ for(let i=0;i<48;i++){
+  const coin=i<7,el=document.createElement('i')
+  el.className='flake'+(coin?' coin':'')
+  el.style.left=(coin?50:Math.random()*98)+'%'
+  if(coin)el.textContent='●'
+  else el.style.cssText+=';width:6px;height:11px;background:'+['#ffdc52','#ff6599','#77fcff','#98ff66'][i%4]
+  modal.append(el)
+  const x=coin?(i-3)*37:0,end=coin?y:modal.clientHeight
+  const anim=el.animate([{opacity:1,transform:'translate('+x+'px,'+(coin?y+115:-14)+'px)'},{opacity:1,offset:.8},{opacity:0,transform:'translate('+(coin?-7:Math.random()*90-45)+'px,'+end+'px) rotate(540deg)'}],{duration:coin?570:1250+Math.random()*700,delay:coin?360+i*80:Math.random()*480})
+  anim.onfinish=()=>el.remove()
+ }
+ target.animate([{transform:'scale(1)'},{transform:'scale(1.12)'},{transform:'scale(1)'}],{duration:380,delay:950})
+}
+function comboGold(n){return n>=50?50:n>=25?25:n>=10?10:0}
+function showRun(t,count){
+ run=t-lastHit<850?run+count:count
+ lastHit=t
+ bestRun=Math.max(bestRun,run)
+ const tier=comboGold(run)
+ if(!tier||tier===comboGold(run-count))return
+ burst.textContent=tier===50?'MASKORA!':tier===25?'SUPER!':'COMBO!'
+ burst.style.color=tier===50?'#ffdc47':tier===25?'#ffadff':'#84fff2'
+ burst.getAnimations().forEach(a=>a.cancel())
+ burst.animate(reduced.matches?[{opacity:1},{opacity:0}]:[{opacity:0,transform:'scale(.8)'},{opacity:1,offset:.16,transform:'scale(1.08)'},{opacity:1,offset:.68},{opacity:0,transform:'translateY(-12px)'}],800)
+}
+
+// Stable indices refer to the deterministic, sorted initial cube array.
+let playingRound=false,roundTimer=0,restoring=false
+let roundOwner=null
+const roundKey=()=>saveKey+'.round.original.1.'+(accountUid?'pi.'+accountUid:'guest')
+function roundError(){
+ const el=document.querySelector('#roundWarning')
+ el.hidden=false
+ el.textContent=english?'Could not save on this device':'Kunde inte spara på enheten'
+}
+function discardRound(){
+ playingRound=false
+ clearTimeout(roundTimer);roundTimer=0
+ try{localStorage.removeItem(roundKey())}catch{roundError()}
+}
+function scheduleRound(){
+ if(!playingRound||restoring||roundTimer)return
+ roundTimer=setTimeout(()=>{roundTimer=0;saveRound()},240)
+}
+function saveRound(){
+ if(roundOwner!==accountUid||!playingRound||restoring||!blocks.length||profile.stage!==level||arena.classList.contains('intro'))return
+ const now=freezeAt||performance.now()
+ const bits=new Uint8Array(Math.ceil(total/8))
+ for(const b of blocks)bits[b.slotId>>3]|=1<<(b.slotId&7)
+ const inFlight=shots.filter(s=>!s.done).map(s=>({id:s.b.slotId,i:s.i,d:s.d,dx:s.dx,dy:s.dy,offset:s.t-now}))
+ const snapshot={level,total,remaining:blocks.length,bits:btoa(String.fromCharCode(...bits)),guns,deck,view,inFlight,
+  usedPower,charges,capacity:profile.ranks.map((n,i)=>n+piOwned[i]+profile.stock[i]),
+  bestRun,run,gap:Math.min(1000,now-lastHit),speed,autoSpin,armed,
+  countdown:deadline?Math.max(1,deadline-(pausedAt||now)):0}
+ try{localStorage.setItem(roundKey(),JSON.stringify(snapshot));document.querySelector('#roundWarning').hidden=true}
+ catch{roundError()}
+}
+function readRound(){
+ try{
+  const s=JSON.parse(localStorage.getItem(roundKey()))
+  if(!s||s.level!==profile.stage||s.level!==level||s.total!==total||!s.remaining)return null
+  const bits=atob(s.bits),live=blocks.map((b,k)=>!!(bits.charCodeAt(k>>3)&(1<<(k&7))))
+  if(live.filter(Boolean).length!==s.remaining||![3,4].includes(s.guns.length)||s.deck.length!==3)return null
+  const counts=Array(colors.length).fill(0),reserved=new Set()
+  blocks.forEach((b,k)=>{if(live[k])counts[b.c]++})
+  for(const shot of s.inFlight){
+   if(!live[shot.id]||reserved.has(shot.id)||!(shot.d>0))return null
+   reserved.add(shot.id);counts[blocks[shot.id].c]--
+  }
+  for(const g of [...s.guns,...s.deck.flat()]){
+   if(!g)continue
+   if(!Number.isInteger(g.a)||g.a<1||!Number.isInteger(g.c)||!colors[g.c])return null
+   counts[g.c]-=g.a
+  }
+  if(counts.some(n=>n!==0)||s.view.length!==3||!s.view.every(r=>r.length===3&&r.every(Number.isFinite)))return null
+  return {...s,live}
+ }catch{return null}
+}
+function restoreRound(s){
+ restoring=true
+ arena.classList.remove('intro')
+ start(s.level)
+ const now=performance.now()
+ blocks.forEach((b,k)=>b.gone=!s.live[k])
+ shots=s.inFlight.map(({id,offset,...shot})=>{
+  const b=blocks[id];b.pending=true
+  return {...shot,b,t:now+offset}
+ })
+ blocks=blocks.filter(b=>!b.gone)
+ guns=s.guns;deck=s.deck;view=s.view;usedPower=s.usedPower
+ charges=charges.map((n,i)=>Math.min(n,Math.max(0,n-s.capacity[i]+s.charges[i])))
+ bestRun=s.bestRun;run=s.run;lastHit=now-s.gap
+ speed=s.speed;autoSpin=s.autoSpin
+ arena.querySelector('header button:last-child').textContent=speed+'×'
+ refreshSettingsLabels();showPowers();arm(s.armed)
+ deadline=s.countdown?now+s.countdown:0
+ freezeAt=pausedAt=0;resumeAt=now+2000;tick=now+150
+ owner.fill(0);lastScan=null;refresh()
+ restoring=false;playingRound=true
+}
+function resumeOnOpen(){
+ if(!arena.classList.contains('intro')||profile.stage===LAST||document.querySelector('dialog[open]'))return
+ const saved=readRound()
+ if(saved)restoreRound(saved)
+}
+addEventListener('pagehide',saveRound)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)saveRound()})
+setInterval(()=>{if(playingRound&&!document.hidden&&!optionsPanel.open&&!modal.open)saveRound()},1200)
+
+let bossPhase=0
+function isBoss(index){return (index+1)%25===0}
+function phaseUpdate(){
+ if(!isBoss(level)||!blocks.length)return
+ const phase=1+Math.floor(3*(total-blocks.length)/total)
+ if(phase===bossPhase)return
+ const turn=bossPhase>0&&!restoring
+ bossPhase=phase
+ stage.textContent='BOSS '+(level+1)+' · '+phase+'/3'
+ if(restoring||arena.classList.contains('intro'))return
+ if(turn){
+  stopSpin()
+  const axis=phase===2?0:1,angle=phase===2?Math.PI*.78:-Math.PI*.52
+  if(reduced.matches)rotate(axis,angle)
+  else pending[axis]=angle
+  clearCountdown();resumeAt=performance.now()+2200
+  lastPose=null
+ }
+ if(armed<0){
+  hint.textContent=turn?(english?'New angle!':'Ny vinkel!'):(english?'Boss turns at ⅓ and ⅔':'Bossen vänder vid ⅓ och ⅔')
+  noticeUntil=performance.now()+2600
+ }
+}
+function start(index){
+ playingRound=false
+ if(!restoring&&!arena.classList.contains('intro'))discardRound()
+
+ usedPower=false;worldScene(index)
+ bossPhase=0;arena.classList.toggle('boss',isBoss(index))
+ previewAt=bestRun=run=noticeUntil=0;lastHit=-Infinity;visibleColors.clear()
+ burst.getAnimations().forEach(a=>a.cancel())
+
+ charges=profile.ranks.map((n,i)=>n+piOwned[i]+profile.stock[i]);heroFx=tapOrigin=null;arm(-1);showPowers()
+ const n=campaign[index],boss=(index+1)%10===0
+ const roll=randomFor(Math.imul(index+1,2654435761))
+ const depthCount=index<10?[3,3,4,4,5,5,6,6,7,10][index]:7+(boss?3:0)+Math.min(2,Math.floor(index/350))
+ const pattern=roll(6),offset=roll(20),span=6+roll(5)
+ const core=shuffle([13,5,14,6,7,4,3,9],roll).slice(0,index<10?[2,3,3,4,4,5,5,5,5,8][index]:boss?8:5+Math.min(2,Math.floor(index/250)))
+
+ const shifts=Array.from({length:depthCount},()=>roll(core.length))
+
+clearCountdown()
+ resumeAt=performance.now()
+lastPose=null;impactTime=-1000;stopSpin();level=index;modal.close();drag=null;view=[[1,0,0],[0,1,0],[0,0,1]];rotate(0,.41);rotate(1,.24);shots=[];tick=0;guns=Array(3).fill(null);deck=[];blocks=[]
+stage.textContent=(isBoss(index)?'BOSS':'BANA')+' '+(index+1)+' / 2000'
+stage.style.color=isBoss(index)?'#ffcf49':'#ffe3b5'
+title.textContent=heroes[n]
+const rgb=inks.map(c=>c.slice(1).match(/../g).map(h=>parseInt(h,16)))
+const src=art[n].getContext('2d').getImageData(0,0,240,240).data
+// One 8 × 8 patch per independent cube. Preserve thin linework and eye highlights.
+const votes=new Uint16Array(inks.length)
+for(let row=0;row<30;row++)for(let col=0;col<30;col++){
+ votes.fill(0)
+ let count=0
+ for(let v=0;v<8;v++)for(let u=0;u<8;u++){
+  const k=((row*8+v)*240+col*8+u)*4
+  if(src[k+3]<120)continue
+  count++
+  for(let c=0;c<rgb.length;c++){
+   const [red,green,blue]=rgb[c]
+   if(Math.abs(src[k]-red)+Math.abs(src[k+1]-green)+Math.abs(src[k+2]-blue)<25){votes[c]++;break}
+  }
+ }
+ if(count<23)continue
+ let face=votes.indexOf(Math.max(...votes))
+ if(!votes[face])face=2
+ if(votes[1]>=20)face=1
+ else if(votes[2]>=(n===0?14:19))face=2
+ const x=col-14.5,y=row-14.5
+ const base=Math.round(.018*x*x+.008*y*y)-5
+ const wave=index<1000?0:[row+5*Math.sin(x*.45),col+5*Math.cos(y*.52),Math.max(Math.abs(x),Math.abs(y))*2,Math.abs(x)*1.3+row,Math.hypot(x,y)*2+Math.atan2(y,x)*4,Math.abs(x*y)/9][pattern]+30
+ const band=index>=1000?Math.floor((wave+offset)/span):Math.floor(([col+row*.42,row,col,Math.hypot(x,y)*1.6,Math.abs(x)+Math.abs(y),col+30-row][pattern]+offset)/span)
+ for(let layer=0;layer<depthCount;layer++){
+  const region=layer%2?band:index>=1000?Math.floor((wave+layer*3+offset)/span)+Math.floor((col+row)/span):Math.floor((row+offset+layer*2)/span)+Math.floor(col/(span+3))
+  const palette=layer%2?core.slice(0,Math.ceil(core.length/2)):core.slice(Math.ceil(core.length/2))
+  const c=layer===0||layer===depthCount-1?face:palette[(region+shifts[layer])%palette.length]
+  blocks.push({x,y,z:base+layer,c,rgb:rgb[c],layer})
+ }
+}
+const grid=new Map()
+for(const b of blocks){b.key=b.x+64*b.y+4096*b.z;grid.set(b.key,b)}
+for(const b of blocks)b.neighbors=[-1,1,-64,64,-4096,4096].map(d=>grid.get(b.key+d))
+blocks.sort((a,b)=>a.z-b.z)
+// Each column stays in layer order. A player can always finish the
+// current layer before committing a slot to a later one.
+deck=[[],[],[]]
+let reserve=roll(3)
+for(let layer=0;layer<depthCount;layer++){
+ const amounts=new Map()
+ for(const b of blocks)if(b.layer===layer)amounts.set(b.c,(amounts.get(b.c)||0)+1)
+ const batch=[]
+ for(const [c,count] of amounts){
+  const parts=Math.ceil(count/(75+roll(22)))
+  for(let k=0;k<parts;k++)batch.push({c,a:Math.floor((count+k)/parts),layer})
+ }
+ const lanes=shuffle([0,1,2].filter(i=>i!==reserve),roll)
+ shuffle(batch,roll).forEach((g,k)=>deck[lanes[k%2]].push(g))
+ reserve=lanes[roll(2)]
+}
+blocks.forEach((b,k)=>b.slotId=k)
+total=bar.max=blocks.length;refresh();startCoach()
+roundOwner=accountUid
+playingRound=!arena.classList.contains('intro')&&!restoring
+if(playingRound)saveRound()
+}
+function gun(g,i){return '<button class="gun" style="--c:'+colors[g.c]+'" '+(i==null?'disabled':'data-column="'+i+'" onclick="pick('+i+')"')+'>'+g.a+'</button>'}
+const bonus=document.querySelector('#bonus'),offer=document.querySelector('#offer')
+const watch=document.querySelector('#watch'),statusLine=document.querySelector('#adStatus')
+let lost=false,busy=false,demoTimer
+function askBonus(){
+ if(guns.length!==3||busy)return
+ lost=modal.open
+ if(lost)modal.close()
+ statusLine.textContent=window.rewardVideo?'Frivillig testannons från Google AdMob. Internet behövs.':'Webbdemo • Simulerad annons i 3 sekunder.'
+ watch.textContent=window.rewardVideo?'Visa testannons':'Starta demo'
+ offer.showModal()
+}
+function cancelBonus(){
+ if(busy&&window.rewardVideo)return
+ clearTimeout(demoTimer)
+ busy=watch.disabled=false
+ offer.close()
+ if(lost)modal.showModal()
+}
+offer.oncancel=e=>{e.preventDefault();cancelBonus()}
+watch.onclick=async()=>{
+ if(busy)return
+ busy=watch.disabled=true
+ const back=document.querySelector('#back')
+ try{
+  let earned
+  if(window.rewardVideo){
+   back.disabled=true
+   statusLine.textContent='Hämtar annons…'
+   earned=await window.rewardVideo()
+  }else{
+   let seconds=3
+   statusLine.textContent='Demo • 3 s kvar'
+   earned=await new Promise(resolve=>{
+    function count(){
+     if(--seconds===0)return resolve(true)
+     statusLine.textContent='Demo • '+seconds+' s kvar'
+     demoTimer=setTimeout(count,1000)
+    }
+    demoTimer=setTimeout(count,1000)
+   })
+  }
+  if(earned&&guns.length===3){
+   clearCountdown()
+   guns.push(null)
+   offer.close()
+   refresh()
+  }else statusLine.textContent='Annonsen slutfördes inte. Ingen plats tillagd.'
+ }catch{statusLine.textContent='Ingen annons tillgänglig. Försök senare.'}
+ finally{busy=watch.disabled=back.disabled=false}
+}
+const privacyButton=document.querySelector('#adPrivacy')
+privacyButton.hidden=!window.adPrivacy
+privacyButton.onclick=async()=>{
+ try{await window.adPrivacy()}catch{privacyButton.textContent='Inga val tillgängliga'}
+}
+function refresh(){
+scheduleRound()
+rack.classList.toggle('six',guns.length===4)
+bonus.hidden=guns.length===4
+
+phaseUpdate()
+bar.value=total-blocks.length
+rack.innerHTML=guns.map(g=>'<div class="slot">'+(g?gun(g):'✦')+'</div>').join('')
+const markup=Array.from({length:9},(_,i)=>{const g=deck[i%3][Math.floor(i/3)];return g?gun(g,i<3?i:null):'<span></span>'}).join('')
+if(markup!==queueMarkup){queue.innerHTML=markup;queueMarkup=markup}
+percent.textContent=Math.floor(100*bar.value/total)+' %'
+left.textContent=blocks.length+' KUBER KVAR'
+aimHelp()
+}
+let soundOn=true,audio,master,effects
+const speaker=document.querySelector('#speaker')
+try{soundOn=localStorage.kubpangSound!=='off'}catch{}
+function showSound(){
+ speaker.textContent=soundOn?'🔊':'🔇'
+ speaker.setAttribute('aria-label',soundOn?'Stäng av ljud':'Slå på ljud')
+}
+showSound()
+speaker.onclick=()=>{
+ soundOn=!soundOn
+ showSound()
+ if(master)master.gain.setTargetAtTime(soundOn ? .36 : 0,audio.currentTime,.004)
+ try{localStorage.kubpangSound=soundOn?'on':'off'}catch{}
+ unlockSound()
+}
+function unlockSound(){
+ if(!soundOn)return
+ try{
+  if(!audio){
+   audio=new (window.AudioContext||window.webkitAudioContext)()
+   master=audio.createGain()
+   master.gain.value=.36
+   master.connect(audio.destination)
+   effects=[false,true].map(impact=>{
+    const rate=audio.sampleRate
+    const buffer=audio.createBuffer(1,Math.ceil(rate*(impact ? .075 : .11)),rate)
+    const data=buffer.getChannelData(0)
+    let phase=0
+    for(let i=0;i<data.length;i++){
+     const t=i/rate
+     const hz=impact ? 930-620*Math.exp(-125*t) : 130+155*Math.exp(-52*t)
+     phase+=2*Math.PI*hz/rate
+     const fade=Math.min(1,t/(impact ? .0018 : .007),(data.length-1-i)/(.012*rate))
+     const env=Math.sin(fade*Math.PI/2)**2*Math.exp(-(impact?76:39)*t)
+     if(impact){
+      const air=(Math.random()-.5)*.085*Math.exp(-330*t)
+      data[i]=env*(.27*Math.sin(phase)+air)
+      continue
+     }
+     data[i]=env*(.35*Math.sin(phase)+.025*Math.sin(phase*2))
+    }
+    return buffer
+   })
+  }
+  if(audio.state!=='running')audio.resume().catch(()=>{})
+ }catch{}
+}
+// Mix simultaneous shots as one volley to keep the volume steady.
+function playEffect(index){
+ if(!soundOn||!effects||document.hidden)return
+ const source=audio.createBufferSource()
+ source.buffer=effects[index]
+ source.playbackRate.value=.94+Math.random()*.12
+ source.connect(master)
+ source.start()
+}
+function pick(i){unlockSound();let j=guns.indexOf(null);if(j>=0&&deck[i]?.length){guns[j]=deck[i].shift();refresh()}}
+queue.addEventListener("touchstart",e=>{
+ const button=e.target.closest("button[data-column]:enabled")
+ if(!button||modal.open)return
+ e.preventDefault() // Suppress the synthetic click after a tap.
+ pick(Number(button.dataset.column))
+},{passive:false})
+// Sample the same projected faces as the displayed model in painter order.
+const mask=document.createElement('canvas')
+mask.width=160;mask.height=149
+const ids=mask.getContext('2d',{willReadFrequently:true})
+ids.scale(.2,.2)
+const buffer=document.createElement('canvas')
+buffer.width=800;buffer.height=744
+const out=ctx.createImageData(800,744)
+const paint=buffer.getContext('2d'),dep=new Float32Array(800*744),owner=new Uint16Array(dep.length)
+function fire(t,shoot){
+let targets=new Map()
+for(let k=0;k<owner.length;k++){
+ if(!owner[k])continue
+ const b=blocks[owner[k]-1]
+ if(b.pending)continue
+ let p=targets.get(b)
+ if(!p)targets.set(b,p={x:0,y:0,d:Infinity})
+ const x=k%800,y=Math.floor(k/800),dist=(x-b.cx)**2+(y-b.cy)**2
+ if(dist<p.d){p.x=x;p.y=y;p.d=dist}
+}
+visibleColors.clear();lastScanStamp++
+for(const b of targets.keys()){visibleColors.add(b.c);b.visibleStamp=lastScanStamp}
+aimHelp()
+if(!shoot)return
+let hit=false
+guns.forEach((g,i)=>{
+ if(!g)return
+ let candidates=[...targets].filter(([b,p])=>!b.pending&&b.c===g.c)
+ candidates.sort(([a],[b])=>a.depth-b.depth)
+ let delay=0
+ for(let [b,p] of candidates.slice(0,4)){
+  b.pending=true
+  shots.push({b,i,t:t+delay,d:215/speed,dx:p.x-b.cx,dy:p.y-b.cy})
+  delay+=21/speed
+  hit=true
+  if(!--g.a){guns[i]=null;break}
+ }
+})
+if(hit){if(coaching&&!firedOnce){firedOnce=true;coachText()}clearCountdown();playEffect(0);refresh();return}
+if(!guns.every(Boolean)||shots.some(s=>!s.done)||!blocks.length)return
+if(!deadline)deadline=t+grace()
+if(t>=deadline){
+ clearCountdown()
+ hint.textContent='Tiden är ute'
+ finish(false)
+ return
+}
+const elapsed=1-(deadline-t)/grace()
+const pulse=reduced.matches?0:Math.cos(2*Math.PI*(4*elapsed+3*elapsed*elapsed))
+edge.hidden=false
+edge.style.opacity=.61+.24*elapsed+.14*pulse
+line.style.strokeDashoffset=100*elapsed
+hint.classList.add('urgent');hint.textContent=(armed>=0?'Tryck på masken · ':'Vrid fram ett mål · ')+Math.ceil((deadline-t)/1000)+' s'
+}
+// A small crowd of rising whoops and scattered handclaps.
+function cheer(){
+ if(!soundOn||!effects||document.hidden)return
+ if(!effects[2]){
+  const rate=24000,buf=audio.createBuffer(1,rate*1.45,rate),data=buf.getChannelData(0)
+  for(let j=0;j<24;j++){
+   const offset=Math.floor(Math.random()*rate*.22),duration=.63+Math.random()*.56
+   const pitch=235+Math.random()*235
+   let phase=0
+   for(let i=0;i<duration*rate;i++){
+    const t=i/rate,u=t/duration
+    const hz=pitch*(.78+.6*(1-Math.exp(-12*u))-.49*u*u+.025*Math.sin(38*t+j))
+    phase+=2*Math.PI*hz/rate
+    const env=Math.min(1,u*10,(1-u)*2)
+    data[offset+i]+=env*(.04*Math.sin(phase)+.018*Math.sin(2*phase)+.008*Math.sin(3*phase))
+   }
+  }
+  for(let j=0;j<70;j++){
+   const offset=Math.floor(rate*(.1+Math.random()*1.24))
+   let noise=0
+   for(let i=0;i<1500;i++){
+    noise=.56*noise+.44*(Math.random()*2-1)
+    data[offset+i]+=.23*noise*Math.min(1,i/75)*Math.exp(-i/300)
+   }
+  }
+  let soft=0
+  for(let i=0;i<data.length;i++){
+   soft+=.32*(data[i]-soft)
+   data[i]=.5*soft*Math.min(1,i/(rate*.14),(data.length-1-i)/(rate*.32))
+  }
+  effects[2]=buf
+ }
+ playEffect(2)
+}
+function finish(win,restored=false){
+ discardRound()
+ if(win&&coaching)endCoach()
+ arm(-1)
+ document.querySelector('#stats').textContent=restored?'':(total-blocks.length)+' kuber · Bästa svit '+bestRun
+
+document.querySelector("#rescue").hidden=win||guns.length===4
+ const final=win&&level===LAST-1
+ const reward=document.querySelector('#reward')
+ const lootPane=document.querySelector("#loot")
+ lootPane.innerHTML=""
+ const medals=modal.querySelector('#medals'),up=modal.querySelector('#upNext')
+ modal.classList.toggle('won',win)
+ medals.replaceChildren();up.replaceChildren()
+ modal.querySelectorAll('.flake').forEach(e=>e.remove())
+ const bonusCoins=comboGold(bestRun)
+ if(win&&!restored){
+  const stars=1+Number(bestRun>=25)+Number(bestRun>=50)
+  medals.innerHTML=[0,1,2].map(i=>'<span class="'+(i<stars?'':'dim')+'">★</span>').join('')
+  medals.setAttribute('aria-label',stars+' av 3 stjärnor')
+  if(!final){
+   const id=campaign[level+1],thumb=document.createElement('canvas')
+   thumb.width=thumb.height=240;thumb.getContext('2d').drawImage(art[id],0,0)
+   up.innerHTML='<div>'+lands[regionOf(level+1)]+' · BANA '+(level+2)+'<b>'+(isBoss(level+1)?'♛ ':'')+heroes[id]+'</b></div>'
+   up.prepend(thumb)
+  }
+ }
+ reward.hidden=!win
+ if(win){
+  const amount=(level+1)%10===0?300:100
+  if(!restored&&profile.stage!==level+1){
+   const previous=badges(profile)
+   profile.coins+=amount+bonusCoins+(usedPower?0:20)
+   profile.stage=level+1
+   if(profile.stage%5===0){
+    const n=profile.stage
+    grantReward(profile,treasure(n))
+    lootPane.innerHTML=boxArt(n)+boxName(n)+' · '+prizeText(treasure(n))
+   }
+   const change={type:'win',level,bestRun,cubes:total,clean:!usedPower,day:todayUTC()}
+   const earned=trackWin(profile,change,change.day)
+   const unlocked=badges(profile).flatMap((on,i)=>on&&!previous[i]?[labels()[i]]:[])
+   if(unlocked.length)lootPane.innerHTML+='<div class="sparkBadge">🏅 '+unlocked.join(' · ')+'<br>'+(english?'Collect in Profile':'Hämta i Profil')+'</div>'
+   if(!usedPower)lootPane.innerHTML+='<div>💎 +20 ★ · '+(english?'No powers':'Utan kraft')+'</div>'
+   if([25,100,250].includes(profile.stage))lootPane.innerHTML+='<div class="sparkBadge">👑 '+(english?'New boss frame':'Ny bossram')+'</div>'
+   if(earned.length)lootPane.innerHTML+='<div class="taskwin">✓ '+earned.length+' uppdrag · '+earned.map(i=>prizeText(payouts[i])).join(' · ')+'</div>'
+   saveProfile(change)
+   cheer()
+  }
+  reward.innerHTML=(restored?'':'+'+amount+' mynt'+(bonusCoins?'<small>+'+bonusCoins+' i kombobonus</small>':''))+'<strong>★ '+profile.coins+' totalt</strong>'
+ }
+ result.textContent=win?(final?'Alla 2 000 banor klara!':isBoss(level)?'Bossen besegrad!':'Banan klar!'):'Tiden är ute!'
+ next.textContent=win?(final?'Börja om från bana 1':'Nästa bana'):'Försök igen'
+ next.onclick=()=>{
+  if(final){profile.stage=0;saveProfile({type:'restart'})}
+  start(win?(level+1)%LAST:level)
+ }
+modal.showModal()
+modal.scrollTop=0
+if(win&&!restored)celebrate()
+}
+modal.oncancel=e=>e.preventDefault()
+// Rotate around screen axes so dragging stays intuitive even upside down.
+function rotate(axis,a){
+ const c=Math.cos(a),s=Math.sin(a),row=view[axis],depth=view[2]
+ view[axis]=row.map((v,i)=>c*v-s*depth[i])
+ view[2]=depth.map((v,i)=>c*v+s*row[i])
+}
+let resumeAt=0
+let impactTime=-1000,lastPaint=-1000,lastPose,lastTime=0
+const pending=[0,0],velocity=[0,0]
+const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+function stopSpin(){
+ pending.fill(0)
+ velocity.fill(0)
+}
+cv.onpointerdown=e=>{
+ if(drag)return
+ stopSpin()
+ tapOrigin=armed>=0?e:null
+ drag=e
+ cv.setPointerCapture(e.pointerId)
+}
+cv.onpointermove=e=>{
+ if(drag?.pointerId!==e.pointerId)return
+ if(tapOrigin&&Math.hypot(e.clientX-tapOrigin.clientX,e.clientY-tapOrigin.clientY)>8)tapOrigin=null
+ const scale=1.18*Math.PI/cv.clientWidth
+ const dt=Math.max(4,e.timeStamp-drag.timeStamp)
+ const blend=1-Math.exp(-dt/38)
+ const delta=[e.clientX-drag.clientX,e.clientY-drag.clientY]
+ if(coaching&&turned<22){turned+=Math.hypot(...delta);coachText()}
+ for(let i=0;i<2;i++){
+  const step=delta[i]*scale
+  pending[i]+=step
+  velocity[i]+=(step/dt-velocity[i])*blend
+ }
+ drag=e
+}
+cv.onpointerup=e=>{
+ if(drag?.pointerId!==e.pointerId)return
+ if(armed>=0&&tapOrigin&&Math.hypot(e.clientX-tapOrigin.clientX,e.clientY-tapOrigin.clientY)<=8)powerHit(e)
+ tapOrigin=null
+ const speed=Math.hypot(...velocity)
+ const coast=reduced.matches||speed<.0015?0:Math.min(.52,.005/speed)*Math.exp(-Math.max(0,e.timeStamp-drag.timeStamp-20)/32)
+ for(let i=0;i<2;i++)velocity[i]*=coast
+ drag=null
+ resumeAt=performance.now()+2000
+}
+cv.onpointercancel=cv.onlostpointercapture=e=>{
+ if(drag?.pointerId===e.pointerId){drag=null;stopSpin();resumeAt=performance.now()+2000}
+}
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden&&deadline&&!pausedAt)pausedAt=performance.now()
+})
+let previewAt=0,freezeAt=0,lastScan
+function frame(t){
+
+if(document.hidden||document.querySelector('#restart').open||optionsPanel.open||shopPanel.open||offer.open||document.querySelector("#policy").open){
+ if(!freezeAt)freezeAt=t
+ if(deadline&&!pausedAt)pausedAt=t
+ requestAnimationFrame(frame);return
+}
+if(freezeAt){
+ if(heroFx)heroFx.t+=t-freezeAt
+ for(const shot of shots)shot.t+=t-freezeAt
+ lastHit+=t-freezeAt
+ freezeAt=0
+}
+if(pausedAt){deadline+=t-pausedAt;pausedAt=0}
+ const dt=Math.min(40,Math.max(1,t-lastTime))
+ lastTime=t
+ const decay=Math.exp(-dt/145)
+ for(let i=0;i<2;i++){
+  let step=pending[i]*(reduced.matches?1:1-Math.exp(-dt/15))
+  pending[i]-=step
+  if(Math.abs(pending[i])<.0002){step+=pending[i];pending[i]=0}
+  if(!drag){
+   step+=velocity[i]*145*(1-decay)
+   velocity[i]*=decay
+   if(Math.abs(velocity[i])<.00002)velocity[i]=0
+  }
+  if(step)rotate(i,step)
+ }
+ if(armed<0&&!drag&&!modal.open&&autoSpin&&t>resumeAt){
+  const ramp=Math.min(1,(t-resumeAt)/500)
+  rotate(0,-Math.PI*2*dt/36000*ramp)
+ }
+const pose=[...view.flat(),level,blocks.length].join()
+if(!heroFx&&!shots.length&&!guns.some(Boolean)&&pose===lastPose&&(!noticeUntil||t<noticeUntil)){requestAnimationFrame(frame);return}
+lastPaint=t;lastPose=shots.length?null:pose
+let aim=(deadline||t>tick)&&!modal.open&&guns.some(Boolean)
+if(aim){tick=t+95/speed;ids.clearRect(0,0,800,745)}
+let impacts=shots.filter(s=>!s.done&&t>=s.t+s.d)
+if(impacts.length){
+ showRun(t,impacts.length);buzz(t)
+ impactTime=t
+ playEffect(1)
+ for(let s of impacts){s.done=true;s.b.gone=true}
+ blocks=blocks.filter(b=>!b.gone);refresh()
+ if(!blocks.length)finish(true)
+}
+const [right,down,depth]=view
+const r=16.8
+ctx.clearRect(0,0,800,744)
+ctx.save();ctx.translate(400,610);ctx.scale(1,.15)
+let shadow=ctx.createRadialGradient(0,0,0,0,0,240)
+shadow.addColorStop(0,'#160e17ac');shadow.addColorStop(1,'#10083100')
+ctx.fillStyle=shadow;ctx.fillRect(-240,-240,480,480);ctx.restore()
+function dot(v,x,y,z){return v[0]*x+v[1]*y+v[2]*z}
+const pix=out.data;pix.fill(0)
+dep.fill(Infinity);owner.fill(0)
+// Rasterise a unit cube once per camera orientation, including face depth.
+const stamp=[]
+for(let j=-21;j<=21;j++)for(let i=-21;i<=21;i++){
+ let lo=-100,hi=100,face=0
+ for(let a=0;a<3;a++){
+  const d=depth[a]||1e-9,mid=-(right[a]*i+down[a]*j)/d,half=(r*.5+.41)/Math.abs(d)
+  if(mid-half>lo){lo=mid-half;face=a}
+  hi=Math.min(hi,mid+half)
+ }
+ if(hi<lo)continue
+ const light=.73+.34*Math.sign(depth[face])*down[face]+.12*Math.sign(depth[face])*right[face]+.3*Math.abs(depth[face])
+ stamp.push([j*800+i,lo,light*(1-.009*j-.004*i+.12*Math.exp(-((i+4)**2+(j+5)**2)/20))])
+}
+const visibleAxes=depth.map((d,i)=>2*i+Number(d<0)).filter(h=>Math.abs(depth[h>>1])>.00001)
+blocks.forEach((b,k)=>{
+ if(visibleAxes.every(h=>b.neighbors[h]&&!b.neighbors[h].gone))return
+ const {x,y,z}=b
+ b.depth=dot(depth,x,y,z)
+ b.cx=400+r*dot(right,x,y,z);b.cy=352+r*dot(down,x,y,z)
+ const center=Math.round(b.cx)+Math.round(b.cy)*800,d=r*b.depth
+ const [R,G,B]=b.rgb
+ for(const st of stamp){
+  const q=center+st[0],dz=d+st[1]
+  if(dep[q]<=dz)continue
+  owner[q]=k+1;dep[q]=dz
+  const idx=q*4,L=st[2]
+  pix[idx]=R*L;pix[idx+1]=G*L;pix[idx+2]=B*L;pix[idx+3]=255
+ }
+})
+// Bevels and shadows follow the actual visible edges, including freshly opened holes.
+for(let q=801;q<owner.length-801;q++){
+ const id=owner[q]
+ if(!id)continue
+ const bright=owner[q-800]!==id||owner[q-1]!==id
+ const dark=owner[q+800]!==id||owner[q+1]!==id
+ const shadow=dep[q]-Math.min(dep[q-1600],dep[q-2])>r*.65
+ if(!bright&&!dark&&!shadow)continue
+ for(let i=q*4;i<q*4+3;i++)pix[i]=shadow?pix[i]*.54:dark?pix[i]*.52:pix[i]*.73+66
+}
+if(isBoss(level)&&!arena.classList.contains('intro')){
+ ctx.save();ctx.translate(400,352)
+ const tint=['','#ffd364','#ff9354','#ff557c'][bossPhase]
+ ctx.strokeStyle=tint;ctx.shadowColor=tint;ctx.shadowBlur=12
+ for(let j=0;j<3;j++){
+  ctx.globalAlpha=j<bossPhase?.75:.18
+  const a=j*2*Math.PI/3-Math.PI/2
+  ctx.lineWidth=4;ctx.beginPath();ctx.arc(0,0,312,a+.045,a+2.05);ctx.stroke()
+ }
+ ctx.fillStyle=tint
+ for(let j=0;j<24;j++){
+  ctx.rotate(Math.PI/12);ctx.fillRect(-2,-300,4,j%4?6:14)
+ }
+ ctx.restore()
+}
+paint.putImageData(out,0,0);ctx.drawImage(buffer,0,0)
+if(!arena.classList.contains('intro')&&!modal.open&&(aim||t>previewAt||!drag&&!autoSpin&&pose!==lastScan&&velocity.every(v=>!v))){lastScan=pose;fire(t,aim);previewAt=t+140}
+shots=shots.filter(({b,i,t:start,d:duration,dx,dy})=>{
+let u=Math.max(0,(t-start)/duration),x=b.cx+dx,y=b.cy+dy
+ctx.fillStyle=b.tint||colors[b.c]
+if(t<start)return true
+if(u<1){
+ const sx=400+(i-(guns.length-1)/2)*768/guns.length
+ const px=sx+(x-sx)*u,py=719+(y-719)*u
+ const tail=Math.max(0,u-.29),tx=sx+(x-sx)*tail,ty=719+(y-719)*tail
+ const trail=ctx.createLinearGradient(tx,ty,px,py)
+ trail.addColorStop(0,colors[b.c]+'00');trail.addColorStop(1,colors[b.c]+'e0')
+ ctx.strokeStyle=trail;ctx.lineWidth=10;ctx.beginPath();ctx.moveTo(tx,ty);ctx.lineTo(px,py);ctx.stroke()
+ ctx.beginPath();ctx.arc(px,py,10,0,7);ctx.fill();ctx.lineWidth=2;ctx.strokeStyle='#ffffffaa';ctx.stroke()
+ ctx.fillStyle='#ffffffcc';ctx.beginPath();ctx.arc(px-3,py-4,3,0,7);ctx.fill()
+ const cannon=rack.children[i]?.firstElementChild
+ if(cannon)cannon.style.rotate=Math.atan2(x-sx,719-y)+'rad'
+}else if(!reduced.matches)for(let k=0;k<9;k++){
+ if(u>2)break
+ if(k===0&&u<1.45){
+  ctx.save();ctx.globalAlpha=1-(u-1)/.45;ctx.strokeStyle='#fff8cd';ctx.lineWidth=3
+  ctx.beginPath();ctx.arc(x,y,6+(u-1)*60,0,7);ctx.stroke();ctx.restore()
+ }
+ const age=u-1,ang=k*2.4+b.x,reach=age*(52+k*10),w=12*(1-age)
+ ctx.save();ctx.translate(x+reach*Math.cos(ang),y+reach*Math.sin(ang)+124*age*age);ctx.rotate(ang+age*6)
+ ctx.fillRect(-w/2,-w/2,w,w);ctx.fillStyle='#ffffff77';ctx.fillRect(-w/2,-w/2,w,w*.3);ctx.restore()
+}
+return u<2})
+drawHero(t)
+requestAnimationFrame(frame)
+}
+const trip=document.querySelector('#travel'),tileBar=document.querySelector('#tiles')
+const tokenNames=['Virvel','Raukron','Blixt','Sol']
+function prizeText([coins,...ids]){return [coins?coins+' mynt':'',...ids.map(i=>'+1 '+tokenNames[i])].filter(Boolean).join(' · ')}
+function boxName(n){return n%50===0?'Diamantkista':n%10===0?'Guldkista':'Bronskista'}
+function boxArt(n,attrs=''){
+ const [a,b]=n%50===0?['#79ffff','#187fd6']:n%10===0?['#ffeb67','#f39510']:['#ffba72','#b25124']
+ return `<svg ${attrs} viewBox="0 0 80 68" aria-hidden="true"><g stroke="#301738" stroke-width="3" stroke-linejoin="round"><rect x="7" y="12" width="66" height="49" rx="8" fill="${b}"/><path d="M5 34V23Q5 8 20 8H60Q75 8 75 23V34Z" fill="${a}"/><path d="M17 34V22Q17 13 24 9H56Q63 13 63 22V34ZM17 35H63V60H17Z" fill="#983752"/><path d="M19 20H61M20 43H60" stroke="#ff8864"/><path fill="${a}" d="M29 29H51V42L40 50 29 42Z"/><circle cx="40" cy="37" r="3"/></g><path fill="white" d="M62 0L65 9 75 12 65 15 62 24 59 15 50 12 59 9Z"/></svg>`
+}
+function todayUTC(){return Math.floor(Date.now()/86400000)}
+let tileDate
+setInterval(()=>{if(tileDate!==todayUTC()&&!writing){tiles();if(trip.open&&trip.querySelector('#days'))calendarView();if(trip.open&&trip.querySelector('.mission')&&!trip.querySelector('form'))missionsView()}},15000)
+function tiles(){
+ tileDate=todayUTC()
+ document.querySelector('#playerBtn').replaceChildren(portrait(profile.avatar),profile.nick||(english?'Profile':'Profil'))
+ document.querySelector('#tasksBtn').textContent='🎯 '+missionCounts(profile,tileDate).filter((n,i)=>n===goals[i]).length+'/3'
+ document.querySelector('#tasksBtn').setAttribute('aria-label','Dagliga uppdrag')
+ const n=Math.min(LAST,5*(1+Math.floor(profile.stage/5)))
+ tileBar.innerHTML=`<button onclick="routePage()"><span>🗺️</span>Bankarta</button><button class="${profile.lastDay<todayUTC()?'available':''}" onclick="calendarView()"><span>🎁</span>Dag ${profile.lastDay>=todayUTC()?(profile.calendar||7):profile.calendar+1}</button><button onclick="boxView(${n})">${boxArt(n)}Bana ${n}</button>`
+}
+function showTrip(content){
+ trip.innerHTML=content+'<button onclick="trip.close()">Tillbaka</button>'
+ if(!trip.open)trip.showModal()
+ trip.scrollTop=0
+}
+function boxView(n){
+ showTrip(`<h2>${boxName(n)}</h2>${boxArt(n,'class="big"')}<p>Bana ${n} · ${prizeText(treasure(n))}</p><p>Kistan öppnas automatiskt när du klarar banan.</p><p>Brons var femte bana · Guld var tionde · Diamant var femtionde</p>`)
+}
+function calendarView(receipt=''){
+ const taken=profile.lastDay>=todayUTC(),index=taken?(profile.calendar+6)%7:profile.calendar
+ showTrip('<h2>Dagliga belöningar</h2><div id="days">'+week.map((r,i)=>{
+ const done=i<index||taken&&i===index
+ return `<div class="${done?'taken':i===index?'today':''}">Dag ${i+1}<b>${done?'✓':i===6?boxArt(10,'width="54"'):['🪙','🌀','🪙','⛰️','🪙','⚡'][i]}</b>${prizeText(r)}</div>`
+ }).join('')+'</div><p>Extra laddningar kan användas en gång. Nästa dag börjar kl. 00.00 UTC.</p>'+(taken?'<p>✓ '+(receipt||'Dagens gåva hämtad')+'</p>':'<button class="gold" id="collect">Hämta gåvan</button>'))
+ if(!taken)trip.querySelector('#collect').onclick=async e=>{
+  if(piBusy||conflict){trip.close();return}
+  const day=todayUTC(),label=prizeText(week[profile.calendar])
+  if(accountUid){
+   const btn=e.currentTarget
+   if(writing||jobs.length||!piToken){btn.textContent='Synka kontot först';return}
+   writing=true;trip.querySelector('button:last-child').disabled=true;trip.oncancel=e=>e.preventDefault();btn.disabled=true;btn.textContent='Hämtar …'
+   try{
+    const r=await callPi({action:'save',owner:accountUid,rev:revision,change:{type:'daily',day}})
+    revision=r.rev;profile=withStock(r.state);updateBalance()
+   }catch{btn.textContent='Ladda om och försök igen';return}
+   finally{writing=false;trip.oncancel=null;trip.querySelector('button:last-child').disabled=false}
+  }else if(dailyGift(profile,day))saveProfile({type:'daily',day})
+  drawLanding();calendarView(label)
+ }
+}
+function routePage(page=Math.floor(Math.min(profile.stage,LAST-1)/10)){
+ const base=page*10,pts=Array.from({length:10},(_,i)=>[158+91*Math.sin(i*1.06),651-i*68])
+ const line=pts.map(([x,y],i)=>i?'C'+pts[i-1][0]+' '+(y+34)+' '+x+' '+(y+34)+' '+x+' '+y:'M'+x+' '+y).join(' ')
+ const nodes=pts.map(([x,y],i)=>{
+  const n=base+i+1,done=n<=profile.stage,active=n===profile.stage+1
+  return `<g transform="translate(${x} ${y})">${active?'<circle r="31" fill="#ffe65655"><animate attributeName="r" values="28;34;28" dur="2s" repeatCount="indefinite"/></circle>':''}<circle cy="4" r="23" fill="#071840"/><circle r="22" fill="${done?'#098574':active?'#ffbe28':'#243d75'}" stroke="${done?'#85ffe0':active?'#fff7aa':'#638dc9'}" stroke-width="3"/><text y="5" text-anchor="middle" fill="${active?'#39200a':'white'}" font-size="15" font-weight="900">${n}</text>${isBoss(n-1)?'<path d="M-13 -21 L-17 -35 -7 -29 0 -40 7 -29 17 -35 13 -21Z" fill="#ffcd42" stroke="#fff4a3" stroke-width="2"/>':''}${done?'<text x="15" y="-15" fill="#97ffdc">✓</text>':''}${n%5?'':boxArt(n,'x="'+(x>158?-84:32)+'" y="-22" width="52" height="44"')}</g>`
+ }).join('')
+ showTrip(`<h2>${lands[regionOf(base)]} · ${regionOf(base)+1}/40</h2><div id="route"><svg viewBox="0 0 316 700"><path fill="none" stroke="#0e2455" stroke-width="23" d="${line}"/><path fill="none" stroke="#8cdcff" stroke-width="4" stroke-dasharray="6 7" d="${line}"/>${nodes}</svg></div><div class="pages"><button ${page?'':'disabled'} onclick="routePage(${page-1})">‹</button>Bana ${base+1}–${base+10}<button ${page>=LAST/10-1?'disabled':''} onclick="routePage(${page+1})">›</button></div><button class="gold" onclick="trip.close();beginButton.click()">${profile.stage===LAST?'Visa resultat':'Spela bana '+(profile.stage+1)}</button>`)
+ const panel=trip.querySelector('#route')
+ panel.style.background=skyFor(regionOf(base))
+ panel.scrollTop=pts[Math.min(9,Math.max(0,profile.stage-base))][1]*panel.clientWidth/316-panel.clientHeight/2
+}
+function goLanding(){
+ saveRound();playingRound=false
+ optionsPanel.close();modal.close();arena.classList.add('intro');drawLanding()
+}
+const beginButton=document.querySelector('#begin')
+function drawLanding(){
+if(playingRound&&!arena.classList.contains('intro')){saveRound();playingRound=false;arena.classList.add('intro')}
+tiles()
+const saved=profile.stage
+start(Math.min(saved,LAST-1))
+const completed=saved===LAST
+document.querySelector('#heroLabel').textContent=completed?'Alla banor klara':lands[regionOf(saved)]+' · '+(isBoss(saved)?'Boss · ':'')+heroes[campaign[saved]]
+document.querySelector('#currentStage').textContent=completed?'2 000 av 2 000':'Bana '+(saved+1)
+document.querySelector('#meter i').style.width=saved/LAST*100+'%'
+
+const savedRound=completed?null:readRound()
+beginButton.textContent=savedRound?(english?'Continue · '+savedRound.remaining+' left':'Fortsätt · '+savedRound.remaining+' kvar'):completed?'Visa resultat':saved?'Fortsätt spela':'Spela'
+beginButton.onclick=()=>{
+ if(savedRound){restoreRound(savedRound);return}
+ document.querySelector('main').classList.remove('intro')
+ start(Math.min(saved,LAST-1))
+ if(completed)finish(true,true)
+}
+}
+drawLanding()
+document.querySelector('#restorePi').onclick=async()=>{
+ if(!piToken||piBusy)return
+ const id=prompt(tr('Pi-betalningens identifierare (Payment ID). Ange aldrig din lösenfras eller API-nyckel.'))?.trim()
+ if(!id)return
+ piBusy=true
+ piLogin.disabled=true
+ renderShop()
+ try{await piRequest('restore',id);piEnd('Testköp återställt')}
+ catch{piEnd('Kunde inte bekräfta köpet. Kontrollera betalnings-ID och Pi-konto.')}
+}
+cloudLabel.onclick=()=>{if(!piBusy)piLogin.click()}
+document.querySelector('#cloudWarning').onclick=()=>{if(!writing&&confirm(tr('Ladda om spelet och hämta senaste sparningen?')))location.reload()}
+if(piEnabled){
+ cloudLabel.hidden=false
+ piLogin.click()
+}else resumeOnOpen()
+requestAnimationFrame(frame)
+document.querySelector('#emblem').src=document.querySelector('link[rel=icon]').href
+bootLanguage()
+</script></html>
